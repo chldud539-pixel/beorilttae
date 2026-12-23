@@ -284,46 +284,16 @@ projects/beorilttae/
 
 ---
 
-## 12. GitHub 푸시 · 공개 배포 다음 단계
+## 12. 공개 저장소 · Render 무료 배포
 
-현재 작업 환경에는 환영님 GitHub 연결이 없어 로컬 완성 상태로 두었습니다. 연결 후 아래 순서로 바로 올릴 수 있습니다.
-
-### GitHub
-
-```bash
-cd projects/beorilttae
-git init
-git add .
-git commit -m "feat: 버릴 때 얼마? — GenRank 연동 대형폐기물·무상수거 SSR 서비스"
-# 환영님 GitHub 연결 후:
-gh repo create beorilttae --public --source=. --remote=origin --push
-```
-
-> 커밋 전 `git status`로 `.env`·키 파일이 없는지 확인하세요. `.gitignore`가 막고 있지만 한 번 더 확인합니다.
-
-### Render (가장 간단)
-
-1. Render → **New → Web Service** → GitHub 저장소 `beorilttae` 연결
-2. Runtime: **Node** · Build Command: 비움(또는 `npm install`) · Start Command: `npm start`
-3. Environment:
-   - `GENRANK_API_KEY` = GenRank API 키(비밀값)
-   - `SITE_URL` = `https://<서비스명>.onrender.com`
-4. 배포 후 확인: `/healthz`, `/robots.txt`, `/sitemap.xml`, `/status`
-5. `render.yaml`을 저장소에 두었으므로 Blueprint 배포도 가능합니다(시크릿 값은 대시보드에서 입력).
-
-### Fly.io / Docker
-
-```bash
-fly launch --no-deploy        # 제공된 Dockerfile 사용, port 8080
-fly secrets set GENRANK_API_KEY=... SITE_URL=https://<앱>.fly.dev
-fly deploy
-```
-
-### 도메인 확정 후 할 일
-
-- `SITE_URL`만 실제 도메인으로 바꿔 재배포하면 canonical·og:image·sitemap·장바구니 공유 링크가 자동으로 그 주소를 씁니다.
-- Google Search Console·Bing Webmaster에 `sitemap.xml`을 제출합니다.
-- (선택) 주간 에디션 갱신이 켜져 있으므로 `GENRANK_API_KEY` 환경변수를 반드시 서버에만 둡니다.
+- **공개 저장소**: <https://github.com/chldud539-pixel/beorilttae> (`main` 브랜치)
+- **배포**: Render **Web Service · Free 플랜** — Region `Singapore`, Runtime `Node` (NODE_VERSION=22), Build Command 비움(외부 패키지 0개), Start Command `node server.js`, Health Check Path `/healthz`. 저장소의 `render.yaml`로 Blueprint 배포도 가능합니다.
+- **환경변수** (Render 대시보드에서 입력, `sync: false` 시크릿):
+  - `GENRANK_API_KEY` — GenRank API 키. 서버에서만 읽고 HTML·저장소·로그에 출력하지 않습니다.
+  - `SITE_URL` — 배포된 실제 주소(`https://<서비스명>.onrender.com`). 확정 후 갱신하면 canonical·og:image·sitemap·장바구니 공유 링크가 자동으로 그 주소를 씁니다.
+- **배포 후 확인**: `/healthz`, `/`, `/compare`, `/robots.txt`, `/sitemap.xml`, `/status` — 응답 HTML에 API 키 문자열이 0건인지 확인.
+- `SITE_URL` 확정 뒤 Google Search Console·Bing Webmaster에 `sitemap.xml`을 제출합니다.
+- Render 외 컨테이너 배포용 `Dockerfile`도 저장소에 포함되어 있습니다(Fly.io 등).
 
 ---
 
