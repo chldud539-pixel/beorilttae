@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "note": "품목 카탈로그. GenRank 카테고리 매핑과 1599-0903 무상방문수거 자격(rule)을 포함한다.",
+    "updated": "2026-12-23"
+  },
+  "items": [
+    {
+      "slug": "sofa",
+      "name": "패브릭 소파",
+      "short": "소파",
+      "group": "가구",
+      "genrankCategory": "products-home-furniture",
+      "genrankQuestion": "home-furniture-best-sofa",
+      "pickup": {
+        "rule": "never",
+        "reason": "폐가구(소파)는 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "1",
+          "label": "1인용"
+        },
+        {
+          "key": "2",
+          "label": "2인용"
+        },
+        {
+          "key": "3",
+          "label": "3인용"
+        },
+        {
+          "key": "4",
+          "label": "4인용 이상"
+        }
+      ],
+      "tips": [
+        "소파는 쿠션을 별도 품목으로 보는 지자체가 있어(해운대구 등) 쿠션 분리 여부를 신고 때 확인하세요.",
+        "스툴·보조소파는 별도 수수료인 지자체가 많습니다."
+      ]
+    },
+    {
+      "slug": "mattress",
+      "name": "매트리스",
+      "short": "매트리스",
+      "group": "가구",
+      "genrankCategory": "products-home-mattresses",
+      "genrankQuestion": "mattresses-overall-ko",
+      "pickup": {
+        "rule": "never",
+        "reason": "매트리스는 가전제품이 아니어서 1599-0903에서 수거하지 않습니다."
+      },
+      "variants": [
+        {
+          "key": "single",
+          "label": "1인용(싱글)"
+        },
+        {
+          "key": "double",
+          "label": "2인용(더블·퀸)"
+        }
+      ],
+      "tips": [
+        "침대틀과 매트리스는 대부분 지자체에서 별도 품목입니다. 세트 요금이 있는 곳(강남·마포 등)은 중복 신고에 주의하세요.",
+        "라텍스·포켓스프링은 일반형보다 비싼 지자체가 있습니다(해운대구)."
+      ]
+    },
+    {
+      "slug": "bedframe",
+      "name": "침대 프레임",
+      "short": "침대틀",
+      "group": "가구",
+      "genrankCategory": "products-home-furniture",
+      "genrankQuestion": "home-furniture-best-bed-mattress",
+      "pickup": {
+        "rule": "never",
+        "reason": "침대 프레임은 폐가구로 1599-0903 수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "single",
+          "label": "1인용"
+        },
+        {
+          "key": "double",
+          "label": "2인용"
+        }
+      ],
+      "tips": [
+        "서랍형·평상형 침대틀은 일반형보다 비싼 지자체가 있습니다(해운대구 14,000~18,000원).",
+        "침대 헤드(머리판)는 별도 품목(2,000~3,000원)인 곳이 많습니다."
+      ]
+    },
+    {
+      "slug": "wardrobe",
+      "name": "장롱·옷장",
+      "short": "장롱",
+      "group": "가구",
+      "genrankCategory": "products-home-furniture",
+      "genrankQuestion": "furniture-brands-offer-quality-ko",
+      "pickup": {
+        "rule": "never",
+        "reason": "폐가구(장롱)는 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "90",
+          "label": "90cm 1쪽"
+        },
+        {
+          "key": "120",
+          "label": "120cm 1쪽"
+        }
+      ],
+      "tips": [
+        "장롱은 '쪽' 단위로 셉니다. 2쪽 옷장은 2번 신고해야 합니다(마포구는 폭 30cm당 4,500원).",
+        "붙박이장처럼 분해가 필요한 경우는 조립·해체 비용이 별도로 들 수 있습니다."
+      ]
+    },
+    {
+      "slug": "refrigerator",
+      "name": "냉장고",
+      "short": "냉장고",
+      "group": "가전",
+      "genrankCategory": "products-home-appliances-major",
+      "genrankQuestion": "home-appliances-major-best-refrigerator",
+      "pickup": {
+        "rule": "single",
+        "reason": "냉장고는 1대부터 1599-0903 무상방문수거 대상입니다(가정용·업소용·김치냉장고 포함)."
+      },
+      "variants": [
+        {
+          "key": "small",
+          "label": "300L 미만"
+        },
+        {
+          "key": "mid",
+          "label": "300~500L"
+        },
+        {
+          "key": "large",
+          "label": "500L 이상"
+        }
+      ],
+      "tips": [
+        "원형 훼손(냉각기·컴프레서 탈거, 분해) 시 무상수거가 거부되고 지자체 스티커를 내야 합니다.",
+        "빌트인·맞춤 제작 대형 제품은 1599-0903 수거 불가입니다."
+      ]
+    },
+    {
+      "slug": "washer",
+      "name": "세탁기",
+      "short": "세탁기",
+      "group": "가전",
+      "genrankCategory": "products-home-appliances-major",
+      "genrankQuestion": "home-appliances-major-best-washing-machine",
+      "pickup": {
+        "rule": "single",
+        "reason": "세탁기는 1대부터 1599-0903 무상방문수거 대상입니다(일반·드럼·탈수기 포함)."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "일반(통돌이)"
+        },
+        {
+          "key": "drum",
+          "label": "드럼세탁기"
+        }
+      ],
+      "tips": [
+        "모터를 떼어낸 세탁기는 원형 훼손으로 무상수거가 거부됩니다.",
+        "렌탈 세탁기는 렌탈사 회수 요청이 먼저입니다."
+      ]
+    },
+    {
+      "slug": "aircon",
+      "name": "에어컨",
+      "short": "에어컨",
+      "group": "가전",
+      "genrankCategory": "products-home-air",
+      "genrankQuestion": "home-appliances-major-transactional-air-conditioner",
+      "pickup": {
+        "rule": "single",
+        "reason": "에어컨은 실내기·실외기 모두 1599-0903 무상방문수거 대상입니다."
+      },
+      "variants": [
+        {
+          "key": "small",
+          "label": "66㎡ 미만(벽걸이·소형)"
+        },
+        {
+          "key": "large",
+          "label": "66㎡ 이상(스탠드·대형)"
+        }
+      ],
+      "tips": [
+        "실외기·벽걸이 제품은 기본 철거가 되어 있어야 수거합니다.",
+        "위험한 곳에 설치된 실외기는 사다리차가 필요해 수거가 거부될 수 있습니다."
+      ]
+    },
+    {
+      "slug": "airpurifier",
+      "name": "공기청정기",
+      "short": "공기청정기",
+      "group": "가전",
+      "genrankCategory": "products-home-air",
+      "genrankQuestion": "air-purifiers-offer-value-money-ko",
+      "pickup": {
+        "rule": "single",
+        "reason": "공기청정기는 1대부터 1599-0903 무상방문수거 대상입니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "가정용 일반"
+        }
+      ],
+      "tips": [
+        "필터는 폐가전 수거 대상이 아닙니다. 종량제 봉투 또는 지자체 안내에 따라 버리세요.",
+        "일부 지자체(강남·송파·마포)는 높이 1m 미만 소형 공기청정기도 자체 무상수거합니다."
+      ]
+    },
+    {
+      "slug": "waterpurifier",
+      "name": "정수기",
+      "short": "정수기",
+      "group": "가전",
+      "genrankCategory": "products-home-water-purifiers",
+      "genrankQuestion": "home-water-purifiers-best-general",
+      "pickup": {
+        "rule": "single",
+        "reason": "전기정수기·냉온수기는 1599-0903 무상방문수거 대상입니다. 단, 렌탈 제품은 렌탈사 회수가 우선입니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "일반(직수·냉온)"
+        }
+      ],
+      "tips": [
+        "렌탈 정수기는 계약서상 소유권이 렌탈사에 있어 렌탈사 무상 회수가 먼저입니다.",
+        "자가 소유 제품은 1599-0903에 '전기정수기'로 예약하세요."
+      ]
+    },
+    {
+      "slug": "vacuum",
+      "name": "청소기·로봇청소기",
+      "short": "청소기",
+      "group": "가전",
+      "genrankCategory": "products-home-vacuums",
+      "genrankQuestion": "home-vacuums-best-general",
+      "pickup": {
+        "rule": "bulk5",
+        "reason": "청소기는 소형 폐가전 다량배출 품목입니다. 5개 이상 동시 배출할 때만 1599-0903 무상수거가 됩니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "가정용"
+        }
+      ],
+      "tips": [
+        "청소기 단독으로는 무상수거가 안 됩니다. 선풍기·전기밥솥·가습기 등 소형 가전을 4개 더 모으면 한꺼번에 0원.",
+        "충전식 배터리(리튬이온)는 분리 가능한 경우 분리배출 안내를 따르세요."
+      ]
+    },
+    {
+      "slug": "tv",
+      "name": "TV",
+      "short": "TV",
+      "group": "가전",
+      "genrankCategory": "products-electronics-tvs",
+      "genrankQuestion": "tvs-picture-quality-ko",
+      "pickup": {
+        "rule": "single",
+        "reason": "TV는 CRT·LCD·LED·프로젝션 모두 1599-0903 무상방문수거 대상입니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "55인치급 LED"
+        }
+      ],
+      "tips": [
+        "벽걸이 TV는 기본 철거 후 배출해야 합니다.",
+        "TV 받침대는 별도 품목(2,000~3,000원)입니다."
+      ]
+    },
+    {
+      "slug": "stroller",
+      "name": "유모차",
+      "short": "유모차",
+      "group": "육아",
+      "genrankCategory": "products-baby-strollers",
+      "genrankQuestion": "baby-strollers-best-strollers",
+      "pickup": {
+        "rule": "never",
+        "reason": "유모차는 전기제품이 아닌 폐가구·용품이라 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "single",
+          "label": "1인용"
+        },
+        {
+          "key": "double",
+          "label": "2인용(쌍둥이)"
+        }
+      ],
+      "tips": [
+        "카시트도 1599-0903 불가이며 지자체 대형폐기물(2,000~4,000원)로 신고합니다.",
+        "일부 지자체는 유모차를 '보행기'와 같은 품목으로 묶어 부릅니다."
+      ]
+    },
+    {
+      "slug": "crib",
+      "name": "아기침대",
+      "short": "아기침대",
+      "group": "육아",
+      "genrankCategory": "products-baby-nursery",
+      "genrankQuestion": "baby-nursery-best-baby-crib-2",
+      "pickup": {
+        "rule": "never",
+        "reason": "아기침대는 폐가구로 1599-0903 수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "유아용 침대"
+        }
+      ],
+      "tips": [
+        "유아용 침대(매트리스 포함)를 별도 품목으로 둔 지자체가 있습니다(마포·해운대).",
+        "원목 범퍼침대는 분해 후 배출하면 운반이 쉬워집니다."
+      ]
+    },
+    {
+      "slug": "massagechair",
+      "name": "안마의자",
+      "short": "안마의자",
+      "group": "가전",
+      "genrankCategory": "products-health-massage",
+      "genrankQuestion": "health-massage-best-massage-chair",
+      "pickup": {
+        "rule": "never",
+        "reason": "안마의자는 의료기기로 1599-0903 수거 불가입니다. 소형가전 다량배출(전기안마기)에서도 안마의자는 제외됩니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "일반용"
+        }
+      ],
+      "tips": [
+        "렌탈 안마의자는 렌탈사 회수가 먼저입니다.",
+        "지자체별 수수료 차이가 가장 큰 품목 중 하나입니다(5,000원~29,000원)."
+      ]
+    },
+    {
+      "slug": "treadmill",
+      "name": "러닝머신",
+      "short": "러닝머신",
+      "group": "운동",
+      "genrankCategory": "products-sports-fitness",
+      "genrankQuestion": "sports-fitness-best-general",
+      "pickup": {
+        "rule": "single",
+        "reason": "러닝머신은 운동기구 중 예외적으로 1599-0903 단일 무상방문수거 대상입니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "가정용"
+        }
+      ],
+      "tips": [
+        "전기로 작동하지 않는 실내자전거·스텝퍼·덤벨은 1599-0903에서 수거하지 않습니다.",
+        "분해·접이 없이 인력으로 옮길 수 있어야 수거가 됩니다."
+      ]
+    },
+    {
+      "slug": "bike",
+      "name": "자전거",
+      "short": "자전거",
+      "group": "운동",
+      "genrankCategory": "products-sports-cycling",
+      "genrankQuestion": "value-money-bikes-ko",
+      "pickup": {
+        "rule": "never",
+        "reason": "자전거는 전기를 쓰지 않는 운동기구라 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "adult",
+          "label": "성인용"
+        },
+        {
+          "key": "kids",
+          "label": "아동용"
+        }
+      ],
+      "tips": [
+        "전동자전거도 배터리를 분리하면 일반 자전거 수수료로 처리하는 곳이 있습니다.",
+        "고장 난 자전거는 지자체 대형폐기물로 신고하세요."
+      ]
+    },
+    {
+      "slug": "piano",
+      "name": "피아노",
+      "short": "피아노",
+      "group": "악기",
+      "genrankCategory": "products-music",
+      "genrankQuestion": "music-best-general-6",
+      "pickup": {
+        "rule": "never",
+        "reason": "악기류(피아노·전자피아노)는 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "upright",
+          "label": "업라이트(일반)"
+        },
+        {
+          "key": "grand",
+          "label": "그랜드"
+        },
+        {
+          "key": "digital",
+          "label": "디지털·전자피아노"
+        }
+      ],
+      "tips": [
+        "업라이트 피아노는 무게가 200kg을 넘어 계단 운반·사다리차 비용이 별도로 들 수 있습니다.",
+        "디지털 피아노는 5,000~8,000원으로 일반 피아노보다 훨씬 저렴합니다."
+      ]
+    },
+    {
+      "slug": "diningtable",
+      "name": "식탁",
+      "short": "식탁",
+      "group": "가구",
+      "genrankCategory": "products-home-furniture",
+      "genrankQuestion": "home-furniture-best-dining-table",
+      "pickup": {
+        "rule": "never",
+        "reason": "폐가구(식탁)는 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "small",
+          "label": "4인용 이하"
+        },
+        {
+          "key": "large",
+          "label": "6인용 이상"
+        }
+      ],
+      "tips": [
+        "대리석 상판은 일반 목재 식탁보다 2~3배 비쌉니다.",
+        "의자는 별도 품목(2,000~3,000원)입니다."
+      ]
+    },
+    {
+      "slug": "desk",
+      "name": "책상",
+      "short": "책상",
+      "group": "가구",
+      "genrankCategory": "products-home-furniture",
+      "genrankQuestion": "home-furniture-best-office-chair",
+      "pickup": {
+        "rule": "never",
+        "reason": "폐가구(책상)는 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "single",
+          "label": "편수·소형"
+        },
+        {
+          "key": "double",
+          "label": "양수·대형"
+        }
+      ],
+      "tips": [
+        "H형 책상(상판+책장+서랍 포함)은 따로 비싼 품목으로 둔 곳이 있습니다(마포 13,000원).",
+        "컴퓨터 책상은 일반 책상보다 저렴한 지자체가 있습니다."
+      ]
+    },
+    {
+      "slug": "bidet",
+      "name": "비데",
+      "short": "비데",
+      "group": "가전",
+      "genrankCategory": "products-home-bidets",
+      "genrankQuestion": "home-bidets-best-general",
+      "pickup": {
+        "rule": "bulk5",
+        "reason": "전기비데는 소형 폐가전 다량배출 품목입니다. 5개 이상 동시 배출할 때만 1599-0903 무상수거가 됩니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "전기비데"
+        }
+      ],
+      "tips": [
+        "비데 단독 배출은 지자체 대형폐기물(1,000~2,000원)로 신고합니다.",
+        "설치형 비데는 수도 연결을 잠그고 분리한 뒤 배출하세요."
+      ]
+    },
+    {
+      "slug": "smallappliance",
+      "name": "전자레인지·에어프라이어",
+      "short": "소형 주방가전",
+      "group": "가전",
+      "genrankCategory": "products-home-appliances-small",
+      "genrankQuestion": "home-appliances-small-best-air-fryer",
+      "pickup": {
+        "rule": "single",
+        "reason": "전자레인지는 1599-0903 단일 무상방문수거 대상입니다. 에어프라이어 등 일부 소형 주방가전은 지자체 표에 따라 다릅니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "전자레인지급"
+        }
+      ],
+      "tips": [
+        "전자레인지는 무상수거(1599-0903) 대상이지만, 에어프라이어·믹서기는 별도 품목로 다량배출(5개 이상) 대상인 지자체가 있습니다.",
+        "공식 표에 없는 소형 주방가전은 '유사 품목'으로 신고해야 합니다."
+      ]
+    },
+    {
+      "slug": "blanket",
+      "name": "이불·침구",
+      "short": "이불",
+      "group": "가구",
+      "genrankCategory": "products-home-bedding",
+      "genrankQuestion": "home-bedding-best-goose-down",
+      "pickup": {
+        "rule": "never",
+        "reason": "이불은 가전제품이 아니어서 1599-0903에서 수거하지 않습니다."
+      },
+      "variants": [
+        {
+          "key": "thick",
+          "label": "솜·겨울 이불"
+        },
+        {
+          "key": "thin",
+          "label": "홑이불·여름 이불"
+        }
+      ],
+      "tips": [
+        "누비이불·홑이불·담요는 헌옷 수거함에 넣을 수 있는 지자체가 있습니다(광주 서구).",
+        "침구류는 수거 기준이 지자체마다 달라 표기 금액을 꼭 확인하세요."
+      ]
+    },
+    {
+      "slug": "storage",
+      "name": "수납장·장식장",
+      "short": "수납장",
+      "group": "가구",
+      "genrankCategory": "products-home-storage",
+      "genrankQuestion": "home-storage-best-gap-storage",
+      "pickup": {
+        "rule": "never",
+        "reason": "수납장·장식장은 폐가구로 1599-0903 무상방문수거 대상이 아닙니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "수납장·장식장(일반)"
+        }
+      ],
+      "tips": [
+        "마포구처럼 가로·높이 면적당으로 부과하는 지자체는 실제 치수로 신고 화면에서 계산해야 합니다.",
+        "높이 180cm 이상 대형 장식장은 한 단계 비싼 품목으로 신고하는 곳이 있습니다."
+      ]
+    },
+    {
+      "slug": "light",
+      "name": "조명기구(스탠드·거실등)",
+      "short": "조명",
+      "group": "가전",
+      "genrankCategory": "products-home-lighting",
+      "genrankQuestion": "home-lighting-best-floor-lamp",
+      "pickup": {
+        "rule": "never",
+        "reason": "조명기구는 1599-0903 폐가전 무상방문수거 품목에 없습니다."
+      },
+      "variants": [
+        {
+          "key": "standard",
+          "label": "일반 조명기구(높이 1m 기준)"
+        }
+      ],
+      "tips": [
+        "형광등·LED 모듈은 조명기구가 아니라 지자체 폐형광등 수거함으로 버릴 수 있습니다.",
+        "샹들리에·장식 조명은 일반 조명보다 비싼 지자체가 있습니다(해운대·마포)."
+      ]
+    }
+  ],
+  "groups": [
+    "가구",
+    "가전",
+    "육아",
+    "운동",
+    "악기"
+  ]
+}

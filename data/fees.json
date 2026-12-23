@@ -1,0 +1,2426 @@
+{
+ "meta": {
+  "checkedAt": "2026-12-23",
+  "regions": [
+   "cheonan",
+   "gangnam",
+   "mapo",
+   "songpa",
+   "suwon",
+   "haeundae",
+   "suseong",
+   "yeonsu",
+   "yuseong",
+   "seogu"
+  ],
+  "note": "fee는 원 단위 정수. null은 해당 지자체 공식 표에 그 품목/규격이 없다는 뜻(평균 폴백 표시). label은 공식 표의 품목·규격 표기."
+ },
+ "regions": {
+  "cheonan": {
+   "sofa": {
+    "1": {
+     "label": "소형 1인용",
+     "fee": 2000,
+     "note": ""
+    },
+    "2": {
+     "label": "소형 2~3인용",
+     "fee": 4000,
+     "note": ""
+    },
+    "3": {
+     "label": "소형 2~3인용",
+     "fee": 4000,
+     "note": ""
+    },
+    "4": {
+     "label": "소형 4~5인용",
+     "fee": 5000,
+     "note": "6인용은 8,000원"
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "1인용 메트리스",
+     "fee": 6000,
+     "note": ""
+    },
+    "double": {
+     "label": "2인용 메트리스",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "1인용 침대 틀",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "2인용 침대 틀",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "90㎝ 장 1쪽",
+     "fee": 10000,
+     "note": ""
+    },
+    "120": {
+     "label": "120㎝ 장 1쪽",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "300ℓ 미만",
+     "fee": 4000,
+     "note": ""
+    },
+    "mid": {
+     "label": "300~500ℓ",
+     "fee": 6000,
+     "note": ""
+    },
+    "large": {
+     "label": "500ℓ 이상",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 모든 규격",
+     "fee": 2000,
+     "note": ""
+    },
+    "drum": {
+     "label": "세탁기 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "66㎡ 미만",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "66-264㎡형",
+     "fee": 5000,
+     "note": "264㎡형 이상은 8,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "높이 1m 이상",
+     "fee": 2000,
+     "note": "1m 미만은 표 미기재"
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "높이 1m 이상",
+     "fee": 4000,
+     "note": "1m 미만은 3,000원"
+    }
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "42인치 이상",
+     "fee": 5000,
+     "note": "42인치 미만은 3,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차",
+     "fee": 2000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": null
+   },
+   "massagechair": {
+    "standard": null
+   },
+   "treadmill": {
+    "standard": {
+     "label": "러닝머신 모든 규격",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "2발",
+     "fee": 3000,
+     "note": ""
+    },
+    "kids": {
+     "label": "3발",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "어프라이트",
+     "fee": 10000,
+     "note": ""
+    },
+    "grand": {
+     "label": "그랜드",
+     "fee": 15000,
+     "note": ""
+    },
+    "digital": {
+     "label": "오르간(풍금) 유사",
+     "fee": 8000,
+     "note": "전자피아노 별도 항목 없음"
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "4인용 미만",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "6인용 이상",
+     "fee": 5000,
+     "note": "4~6인용은 4,000원"
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "한쪽 서랍",
+     "fee": 4000,
+     "note": ""
+    },
+    "double": {
+     "label": "양쪽 서랍",
+     "fee": 6000,
+     "note": "서랍 없음 3,000원"
+    }
+   },
+   "bidet": {
+    "standard": null
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자레인지 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "두꺼운 이불(장당)",
+     "fee": 3000,
+     "note": ""
+    },
+    "thin": {
+     "label": "홑이불(장당)",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장 90×180㎝ 미만",
+     "fee": 3000,
+     "note": "90×180 이상 6,000원"
+    }
+   },
+   "light": {
+    "standard": null
+   }
+  },
+  "gangnam": {
+   "sofa": {
+    "1": {
+     "label": "쇼파 1인용",
+     "fee": 3000,
+     "note": ""
+    },
+    "2": {
+     "label": "쇼파 2인용",
+     "fee": 5000,
+     "note": ""
+    },
+    "3": {
+     "label": "쇼파 3인용",
+     "fee": 7000,
+     "note": ""
+    },
+    "4": {
+     "label": "쇼파 4인용 이상",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 1인용(매트리스)",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용(매트리스)",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 1인용(틀)",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용(틀)",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱 100cm미만 1쪽",
+     "fee": 10000,
+     "note": ""
+    },
+    "120": {
+     "label": "장롱 100cm이상 1쪽",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 300ℓ미만",
+     "fee": 4000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고 300ℓ이상",
+     "fee": 6000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고 500ℓ이상",
+     "fee": 8000,
+     "note": "양문형 600ℓ이상 12,000원"
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 10kg 이상",
+     "fee": 5000,
+     "note": "10kg 미만 3,000원"
+    },
+    "drum": {
+     "label": "세탁기 10kg 이상",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 66㎡미만",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨 66㎡이상",
+     "fee": 5000,
+     "note": "264㎡이상 8,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 높이 1m미만(무상수거제품)",
+     "fee": 0,
+     "note": "1m 이상은 5,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "정수기 높이 1m미만(무상수거제품)",
+     "fee": 0,
+     "note": "1m 이상은 5,000원"
+    }
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 모든 규격(무상수거제품)",
+     "fee": 0,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전 42인치 이상",
+     "fee": 7000,
+     "note": "25~42인치 5,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차(보행기) 모든규격",
+     "fee": 3000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차(보행기) 모든규격",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "침대 유아용 침대",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 모든 규격",
+     "fee": 20000,
+     "note": ""
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "러닝머신 모든 규격",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 성인용",
+     "fee": 3000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 아동용(2륜)",
+     "fee": 3000,
+     "note": "3륜 2,000원"
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 일반",
+     "fee": 15000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 일반",
+     "fee": 15000,
+     "note": ""
+    },
+    "digital": {
+     "label": "피아노 디지털(오르간 포함)",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁(테이블) 3인용 이하",
+     "fee": 2000,
+     "note": ""
+    },
+    "large": {
+     "label": "식탁(테이블) 4인용 이상",
+     "fee": 5000,
+     "note": "대리석 5인용 이상 12,000원"
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수책상",
+     "fee": 4000,
+     "note": "컴퓨터용/서랍없음 3,000원"
+    },
+    "double": {
+     "label": "책상 양수책상",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "bidet": {
+    "standard": {
+     "label": "비데 모든 규격",
+     "fee": 1000,
+     "note": ""
+    }
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자렌지 모든 규격(무상수거제품)",
+     "fee": 0,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 모든규격",
+     "fee": 2000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불 모든규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장 100cm 미만",
+     "fee": 6000,
+     "note": "100cm 이상 9,000원"
+    }
+   },
+   "light": {
+    "standard": null
+   }
+  },
+  "mapo": {
+   "sofa": {
+    "1": {
+     "label": "소파 1인용당",
+     "fee": 4000,
+     "note": ""
+    },
+    "2": {
+     "label": "소파 2인용",
+     "fee": 8000,
+     "note": ""
+    },
+    "3": {
+     "label": "소파 3인용",
+     "fee": 12000,
+     "note": ""
+    },
+    "4": {
+     "label": "소파 4인용",
+     "fee": 16000,
+     "note": ""
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 1인용 매트리스(스프링), 라텍스",
+     "fee": 7000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용 매트리스(스프링), 라텍스",
+     "fee": 11000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 1인용 침대틀(서랍별도)",
+     "fee": 4000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용 침대틀(서랍별도)",
+     "fee": 5000,
+     "note": "1인전체 13,000원·2인전체 19,000원"
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱 가로 30cm당 × 3쪽",
+     "fee": 13500,
+     "note": "30cm당 4,500원"
+    },
+    "120": {
+     "label": "장롱 가로 30cm당 × 4쪽",
+     "fee": 18000,
+     "note": "30cm당 4,500원"
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 300리터 미만",
+     "fee": 6000,
+     "note": "재활용불가시 기준"
+    },
+    "mid": {
+     "label": "냉장고 300리터 이상",
+     "fee": 8000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고 500리터 이상",
+     "fee": 11000,
+     "note": ""
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 10kg이상",
+     "fee": 6000,
+     "note": "10kg미만 5,000원"
+    },
+    "drum": {
+     "label": "세탁기 10kg이상",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨(실외기포함) 66m²미만",
+     "fee": 4000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨(실외기포함) 66m²이상",
+     "fee": 7000,
+     "note": "80m²이상 11,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 정화면적 30㎡ 이상(높이 30cm이상)",
+     "fee": 2000,
+     "note": "66㎡ 3,000원·80㎡ 4,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "정수기 20ℓ 이상",
+     "fee": 5000,
+     "note": "20ℓ 미만 3,000원"
+    }
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 가정용(무상-소형폐가전)",
+     "fee": 0,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "TV 42~64인치 미만(LED, LCD, UHD)",
+     "fee": 6000,
+     "note": "64인치 이상 8,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차 1인용",
+     "fee": 3000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차 2인용",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "유아용 침대 1인용",
+     "fee": 5000,
+     "note": "매트리스포함 7,000원"
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 일반용",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "러닝머신",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 성인용(2발)",
+     "fee": 4000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 아동용(2발)",
+     "fee": 4000,
+     "note": "3발 3,000원"
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 일반기준(그랜드x)",
+     "fee": 30000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 일반기준(그랜드x)",
+     "fee": 30000,
+     "note": ""
+    },
+    "digital": {
+     "label": "전자피아노(오르간) 전자피아노(디지털)",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁(테이블) 4인용 이하",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "식탁(테이블) 5인용 이상",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 120cm 미만(서랍, 유리 별도)",
+     "fee": 3000,
+     "note": "120cm 4,000원·초과 6,000원·편수 6,000원"
+    },
+    "double": {
+     "label": "책상 양수(유리 별도)",
+     "fee": 9000,
+     "note": "H형 13,000원"
+    }
+   },
+   "bidet": {
+    "standard": {
+     "label": "전기비데(무상-소형폐가전)",
+     "fee": 0,
+     "note": ""
+    }
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자레인지 가정용",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 솜이불",
+     "fee": 3000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불 여름이불",
+     "fee": 1000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장 가로50cm×높이50cm당",
+     "fee": 1000,
+     "note": "면적당 부과 — 실제 신고 화면에서 산정"
+    }
+   },
+   "light": {
+    "standard": {
+     "label": "조명기구(등류) 1m 이상",
+     "fee": 2000,
+     "note": "1m 미만 1,000원·샹들리에 3,000원"
+    }
+   }
+  },
+  "songpa": {
+   "sofa": {
+    "1": {
+     "label": "소파(안락의자) 1인용",
+     "fee": 4000,
+     "note": ""
+    },
+    "2": {
+     "label": "소파(안락의자) 2인용",
+     "fee": 7000,
+     "note": ""
+    },
+    "3": {
+     "label": "소파(안락의자) 3인용",
+     "fee": 10000,
+     "note": ""
+    },
+    "4": {
+     "label": "소파(안락의자) 4인용",
+     "fee": 13000,
+     "note": "스툴 3,000원"
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대(목재) 1인용 매트리스",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대(목재) 2인용 매트리스",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대(목재) 1인용 침대 틀",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대(목재) 2인용 침대 틀",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱 너비 100cm 미만(쪽당)",
+     "fee": 10000,
+     "note": ""
+    },
+    "120": {
+     "label": "장롱 너비 100cm 이상(쪽당)",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 300L 미만",
+     "fee": 5000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고 300L 이상",
+     "fee": 7000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고 500L 이상",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 10kg 이상",
+     "fee": 4000,
+     "note": "10kg 이하 3,000원"
+    },
+    "drum": {
+     "label": "세탁기 10kg 이상",
+     "fee": 4000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 66㎡ 미만",
+     "fee": 4000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨 66㎡ 이상",
+     "fee": 6000,
+     "note": "264㎡ 이상 9,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 가장긴면 1m 미만(무상수거)",
+     "fee": 0,
+     "note": "1m 이상 4,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "정수기 높이 1m 미만(무상수거)",
+     "fee": 0,
+     "note": "1m 이상 4,000원"
+    }
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 가정용(무상수거)",
+     "fee": 0,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전 42인치 이상",
+     "fee": 7000,
+     "note": "25인치 이상 5,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차 1인용",
+     "fee": 2000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차 2인용",
+     "fee": 4000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "침대(목재) 유아용",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 모든규격",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "헬스기구 런닝머신",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 성인용",
+     "fee": 3000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 아동용 2륜",
+     "fee": 2000,
+     "note": "3륜 2,000원"
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 일반용",
+     "fee": 16000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 일반용",
+     "fee": 16000,
+     "note": ""
+    },
+    "digital": {
+     "label": "피아노 디지털피아노",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁(나무) 3인이하",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "식탁(나무) 6인이상",
+     "fee": 5000,
+     "note": "4인이상 4,000원"
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수",
+     "fee": 5000,
+     "note": "컴퓨터 책상 3,000원"
+    },
+    "double": {
+     "label": "책상 양수",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bidet": {
+    "standard": {
+     "label": "비데",
+     "fee": 1000,
+     "note": ""
+    }
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자레인지(무상수거)",
+     "fee": 0,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 겨울용",
+     "fee": 2000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장(찬장) 높이 120cm미만",
+     "fee": 4000,
+     "note": "120cm이상 6,000원"
+    }
+   },
+   "light": {
+    "standard": {
+     "label": "조명기구 폭, 높이 1m이상",
+     "fee": 2000,
+     "note": "1m미만 1,000원"
+    }
+   }
+  },
+  "suwon": {
+   "sofa": {
+    "1": {
+     "label": "응접세트(소파) 1인용",
+     "fee": 3000,
+     "note": ""
+    },
+    "2": {
+     "label": "응접세트(소파) 2인용",
+     "fee": 5000,
+     "note": ""
+    },
+    "3": {
+     "label": "응접세트(소파) 3인용 이상",
+     "fee": 7000,
+     "note": ""
+    },
+    "4": {
+     "label": "응접세트(소파) 3인용 이상",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 1인용 매트리스",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용 매트리스",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 1인용 사각 틀",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용 사각 틀",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장농 폭 120㎝ 미만 1쪽",
+     "fee": 6000,
+     "note": "60㎝ 1쪽 4,000원"
+    },
+    "120": {
+     "label": "장농 폭 120㎝ 이상 1쪽",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 300ℓ 미만",
+     "fee": 4000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고 300ℓ 이상",
+     "fee": 6000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고 500ℓ 이상",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 모든 규격",
+     "fee": 3000,
+     "note": ""
+    },
+    "drum": {
+     "label": "세탁기 모든 규격",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 66㎡ 미만",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨 66㎡ 이상",
+     "fee": 5000,
+     "note": "264㎡ 이상 8,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 높이 1m 이상",
+     "fee": 5000,
+     "note": "1m 미만 2,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": null
+   },
+   "vacuum": {
+    "standard": {
+     "label": "공기청정기 1m 미만 유사품목(진공청소기 등)",
+     "fee": 2000,
+     "note": "공식 표의 유사품목 안내에 따른 적용"
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전 42인치 이상",
+     "fee": 7000,
+     "note": "19~42인치 5,000원"
+    }
+   },
+   "stroller": {
+    "single": null,
+    "double": null
+   },
+   "crib": {
+    "standard": null
+   },
+   "massagechair": {
+    "standard": null
+   },
+   "treadmill": {
+    "standard": {
+     "label": "오락기 대형 유사품목(러닝머신 등)",
+     "fee": 8000,
+     "note": "공식 표의 유사품목 안내에 따른 적용"
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "타이어 소형 유사품목(자전거 등)",
+     "fee": 3000,
+     "note": "공식 표의 유사품목 안내에 따른 적용"
+    },
+    "kids": null
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 어프라이트",
+     "fee": 10000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 그랜드",
+     "fee": 15000,
+     "note": ""
+    },
+    "digital": null
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁(의자별도) 6인용 미만",
+     "fee": 4000,
+     "note": ""
+    },
+    "large": {
+     "label": "식탁(의자별도) 6인용 이상",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수",
+     "fee": 4000,
+     "note": ""
+    },
+    "double": {
+     "label": "책상 양수",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "bidet": {
+    "standard": null
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "가스오븐레인지 1m 미만 유사품목(전자레인지 등)",
+     "fee": 2000,
+     "note": "공식 표의 유사품목 안내에 따른 적용"
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 동절기용(장당)",
+     "fee": 2000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불 하절기용(장당)",
+     "fee": 1000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장(책장) 폭 90㎝×높이 180㎝ 미만",
+     "fee": 3000,
+     "note": "이상 4,000원"
+    }
+   },
+   "light": {
+    "standard": null
+   }
+  },
+  "haeundae": {
+   "sofa": {
+    "1": {
+     "label": "소파(쿠션 별도) 1인용(폭 0.8m 이하)",
+     "fee": 7000,
+     "note": ""
+    },
+    "2": {
+     "label": "소파(쿠션 별도) 2인용(폭 1.3m 이하)",
+     "fee": 11000,
+     "note": ""
+    },
+    "3": {
+     "label": "소파(쿠션 별도) 3인용(폭 1.8m 이하)",
+     "fee": 15000,
+     "note": ""
+    },
+    "4": {
+     "label": "소파(쿠션 별도) 3인용(폭 1.8m 이하) 유사",
+     "fee": 15000,
+     "note": "4인용 별도 규격 없음"
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 매트리스 일반형 1인용(가로 1.2m 미만)",
+     "fee": 11000,
+     "note": "라텍스·포켓스프링 15,000원"
+    },
+    "double": {
+     "label": "침대 매트리스 일반형 2인용(가로 1.2~1.5m 미만)",
+     "fee": 15000,
+     "note": "3인용 22,000원"
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 침대틀 일반형 1인용(가로 1.2m 미만)",
+     "fee": 7000,
+     "note": "서랍형·평상형 14,000원"
+    },
+    "double": {
+     "label": "침대 침대틀 일반형 2인용(가로 1.2~1.5m 미만)",
+     "fee": 10000,
+     "note": "서랍형·평상형 18,000원"
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱 가로 90cm 이상 ~ 120cm 미만",
+     "fee": 14000,
+     "note": "90cm 미만 12,000원"
+    },
+    "120": {
+     "label": "장롱 가로 120cm 이상",
+     "fee": 18000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고(가정용) 300L 미만",
+     "fee": 8000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고(가정용) 300L 이상 500L 미만",
+     "fee": 12000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고(가정용) 500L 이상 1000L 미만",
+     "fee": 16000,
+     "note": "1000L 이상 21,000원"
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 10kg 이상 15kg 미만",
+     "fee": 5000,
+     "note": "15kg 이상 7,000원·10kg 미만 3,000원"
+    },
+    "drum": {
+     "label": "드럼세탁기 10kg 이상 15kg 미만",
+     "fee": 26000,
+     "note": "15kg 이상 30,000원"
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨, 온풍기 66㎡ 미만",
+     "fee": 6000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨, 온풍기 66㎡ 이상 264㎡ 미만",
+     "fee": 9000,
+     "note": "264㎡ 이상 20,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 높이 1m 이상",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "정수기 높이 1m 이상",
+     "fee": 4000,
+     "note": ""
+    }
+   },
+   "vacuum": {
+    "standard": null
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전 49인치 이상",
+     "fee": 10000,
+     "note": "29~49인치 5,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차 소형(1인용)",
+     "fee": 3000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차 대형(2인용)",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "침대 유아용침대(매트리스 포함)",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 모든규격",
+     "fee": 29000,
+     "note": ""
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "운동기구 런닝머신",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 성인용",
+     "fee": 3500,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 소아용",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 업라이트",
+     "fee": 20000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 그랜드",
+     "fee": 30000,
+     "note": ""
+    },
+    "digital": {
+     "label": "피아노 디지털",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁 목재 2인용 이하",
+     "fee": 4000,
+     "note": "목재 4인용 6,000원"
+    },
+    "large": {
+     "label": "식탁 목재 6인용 이상",
+     "fee": 8000,
+     "note": "대리석 6인용 이상 18,000원"
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수, 소형(가로 1.2~1.6m 미만)",
+     "fee": 6000,
+     "note": "컴퓨터책상 5,000원"
+    },
+    "double": {
+     "label": "책상 양수, 대형(가로 1.6m 이상)",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bidet": {
+    "standard": null
+   },
+   "smallappliance": {
+    "standard": null
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 솜이불(1채 당)",
+     "fee": 5000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불 홑이불(1채 당)",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장·진열장 가로 90cm 미만",
+     "fee": 12000,
+     "note": "90~120cm 14,000원·120cm 이상 18,000원"
+    }
+   },
+   "light": {
+    "standard": {
+     "label": "조명기구 일반용",
+     "fee": 1000,
+     "note": "장식용 6,000원"
+    }
+   }
+  },
+  "suseong": {
+   "sofa": {
+    "1": {
+     "label": "쇼파 1인용",
+     "fee": 3000,
+     "note": "1인 추가 시 1,000원"
+    },
+    "2": {
+     "label": "쇼파 1인용 + 1인 추가",
+     "fee": 4000,
+     "note": ""
+    },
+    "3": {
+     "label": "쇼파 1인용 + 2인 추가",
+     "fee": 5000,
+     "note": ""
+    },
+    "4": {
+     "label": "쇼파 1인용 + 3인 추가",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 1인용(싱글) 매트리스",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용(더블) 매트리스",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 1인용(싱글) 구조물",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용(더블) 구조물",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱 90㎝장 1쪽",
+     "fee": 10000,
+     "note": ""
+    },
+    "120": {
+     "label": "장롱 120㎝장 1쪽",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 300리터 미만",
+     "fee": 5000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고 300리터 이상",
+     "fee": 7000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고 500리터 이상",
+     "fee": 9000,
+     "note": ""
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 8kg 이상",
+     "fee": 6000,
+     "note": "8kg 미만 5,000원"
+    },
+    "drum": {
+     "label": "세탁기 8kg 이상",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 66㎡형(30평) 미만",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨 66㎡형(30평) 이상",
+     "fee": 6000,
+     "note": "264㎡형 이상 8,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 높이 1m이상",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "waterpurifier": {
+    "standard": null
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 가정용",
+     "fee": 1000,
+     "note": "업소용 2,000원"
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전(TV) 42인치 이상",
+     "fee": 6000,
+     "note": "42인치 미만 3,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차 모든 규격",
+     "fee": 2000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": null
+   },
+   "massagechair": {
+    "standard": null
+   },
+   "treadmill": {
+    "standard": null
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 성인용",
+     "fee": 3000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 어린이용",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 업라이트",
+     "fee": 13000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 그랜드",
+     "fee": 18000,
+     "note": ""
+    },
+    "digital": {
+     "label": "피아노 디지털",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁(탁자) 4인용 이하",
+     "fee": 3000,
+     "note": ""
+    },
+    "large": {
+     "label": "식탁(탁자) 6인용",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수·소형",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "책상 양수·대형",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "bidet": {
+    "standard": null
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자(가스)렌지 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 등 솜이불(장당)",
+     "fee": 2000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불 등 일반이불(장당)",
+     "fee": 1000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장 90㎝×180㎝ 미만",
+     "fee": 3000,
+     "note": "90×180 이상 9,000원·120×180 이상 13,000원"
+    }
+   },
+   "light": {
+    "standard": null
+   }
+  },
+  "yeonsu": {
+   "sofa": {
+    "1": {
+     "label": "소파 1인용(개당)",
+     "fee": 5000,
+     "note": ""
+    },
+    "2": {
+     "label": "소파 2인용(개당)",
+     "fee": 6000,
+     "note": ""
+    },
+    "3": {
+     "label": "소파 3인용(개당)",
+     "fee": 10000,
+     "note": ""
+    },
+    "4": {
+     "label": "소파 4인용(분리불가)",
+     "fee": 11000,
+     "note": "4인용(2인용 두개) 12,000원"
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 매트리스 싱글(슈퍼싱글), 더블",
+     "fee": 8000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 매트리스 퀸, 킹",
+     "fee": 9000,
+     "note": "라지킹 10,000원"
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 프레임 싱글(슈퍼싱글), 더블",
+     "fee": 11000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 프레임 퀸, 킹",
+     "fee": 17000,
+     "note": "라지킹 22,000원"
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱(1쪽 당) 너비 90cm 이하",
+     "fee": 8000,
+     "note": "90cm 초과 10,000원"
+    },
+    "120": {
+     "label": "장롱(1쪽 당) 너비 120cm 이상",
+     "fee": 11000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": null,
+    "mid": null,
+    "large": null
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 8㎏ 이상",
+     "fee": 6000,
+     "note": "8㎏ 미만 5,000원"
+    },
+    "drum": {
+     "label": "세탁기 8㎏ 이상",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 66㎡ 미만",
+     "fee": 5000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨 66㎡ 이상",
+     "fee": 7000,
+     "note": "264㎡ 이상 10,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 1m 이상",
+     "fee": 4000,
+     "note": "1m 미만 2,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": null
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 모든 규격",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전 25인치 이상",
+     "fee": 5000,
+     "note": "25인치 미만 3,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유아용품 유모차, 보행기",
+     "fee": 3000,
+     "note": ""
+    },
+    "double": {
+     "label": "유아용품 유모차, 보행기",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "침대 프레임 유아용",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 모든 규격",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "실내운동기구 러닝머신",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거(일반)",
+     "fee": 5000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거(어린이)",
+     "fee": 4000,
+     "note": "유아용 3,000원"
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 일반(업라이트)",
+     "fee": 11000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 대형(그랜드)",
+     "fee": 12000,
+     "note": ""
+    },
+    "digital": {
+     "label": "피아노 전자피아노",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁 6인용 미만(의자 별도)",
+     "fee": 6000,
+     "note": ""
+    },
+    "large": {
+     "label": "식탁 6인용 이상(의자 별도)",
+     "fee": 7000,
+     "note": "대리석 6인용 이상 12,000원"
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수(외서랍, 무서랍)",
+     "fee": 6000,
+     "note": ""
+    },
+    "double": {
+     "label": "책상 양수(양서랍)",
+     "fee": 7000,
+     "note": "H형 10,000원"
+    }
+   },
+   "bidet": {
+    "standard": null
+   },
+   "smallappliance": {
+    "standard": null
+   },
+   "blanket": {
+    "thick": null,
+    "thin": null
+   },
+   "storage": {
+    "standard": {
+     "label": "수납장 모든 규격",
+     "fee": 4000,
+     "note": "장식장·진열장은 가로 길이별 4,000~8,000원"
+    }
+   },
+   "light": {
+    "standard": {
+     "label": "탁상 조명 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   }
+  },
+  "yuseong": {
+   "sofa": {
+    "1": {
+     "label": "쇼파 1인용",
+     "fee": 2000,
+     "note": ""
+    },
+    "2": {
+     "label": "쇼파 2인용",
+     "fee": 4000,
+     "note": ""
+    },
+    "3": {
+     "label": "쇼파 3인용",
+     "fee": 6000,
+     "note": ""
+    },
+    "4": {
+     "label": "쇼파 4인용",
+     "fee": 8000,
+     "note": "6인용 10,000원"
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 1인용(매트리스)",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용(매트리스)",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 1인용(침대틀)",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용(침대틀)",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장롱 90㎝이상 1쪽",
+     "fee": 10000,
+     "note": "어린이용 1쪽 8,000원"
+    },
+    "120": {
+     "label": "장롱 120㎝이상 1쪽",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 400L미만",
+     "fee": 6000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고 400L이상",
+     "fee": 8000,
+     "note": "600L이상 10,000원"
+    },
+    "large": {
+     "label": "냉장고 600L이상",
+     "fee": 10000,
+     "note": "800L이상 15,000원"
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 10㎏이상",
+     "fee": 8000,
+     "note": "10㎏미만 5,000원"
+    },
+    "drum": {
+     "label": "세탁기 10㎏이상",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 50㎡ 미만",
+     "fee": 4000,
+     "note": "50㎡ 이상 5,000원"
+    },
+    "large": {
+     "label": "에어컨 83㎡ 이상",
+     "fee": 8000,
+     "note": "165㎡ 이상 10,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 높이1m이상",
+     "fee": 4000,
+     "note": "높이1m미만 3,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "온수기,정수기 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 모든 규격",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비전 55인치 이상",
+     "fee": 15000,
+     "note": "42인치 이상 8,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차 모든 규격",
+     "fee": 2000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "침대 어린이용(매트리스)",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 모든 규격",
+     "fee": 5000,
+     "note": "바디프랜드용 15,000원"
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "운동기구 러닝머신",
+     "fee": 8000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 이륜",
+     "fee": 3000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 삼륜(유아용)",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 어프라이드",
+     "fee": 10000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 그랜드",
+     "fee": 15000,
+     "note": ""
+    },
+    "digital": {
+     "label": "피아노 디지털",
+     "fee": 5000,
+     "note": ""
+    }
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁 6인용 미만",
+     "fee": 4000,
+     "note": "대리석 8,000원"
+    },
+    "large": {
+     "label": "식탁 6인용 이상",
+     "fee": 6000,
+     "note": ""
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수",
+     "fee": 5000,
+     "note": "컴퓨터용 3,000원"
+    },
+    "double": {
+     "label": "책상 양수",
+     "fee": 6000,
+     "note": "세트 10,000원"
+    }
+   },
+   "bidet": {
+    "standard": {
+     "label": "비데 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자렌지 모든 규격",
+     "fee": 4000,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": {
+     "label": "이불 솜이불",
+     "fee": 5000,
+     "note": ""
+    },
+    "thin": {
+     "label": "이불 홑이불",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장 너비1m×높이2m미만",
+     "fee": 5000,
+     "note": "1m×2m 이상 8,000원"
+    }
+   },
+   "light": {
+    "standard": null
+   }
+  },
+  "seogu": {
+   "sofa": {
+    "1": {
+     "label": "응접셋트 1인용 소파",
+     "fee": 5000,
+     "note": "팔걸이 없음 3,000원"
+    },
+    "2": {
+     "label": "응접셋트 2인용 소파",
+     "fee": 7000,
+     "note": ""
+    },
+    "3": {
+     "label": "응접셋트 3인용 소파",
+     "fee": 10000,
+     "note": ""
+    },
+    "4": {
+     "label": "응접셋트 4인용 소파",
+     "fee": 14000,
+     "note": "5인용 이상 15,000원"
+    }
+   },
+   "mattress": {
+    "single": {
+     "label": "침대 1인용 매트리스",
+     "fee": 8000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용 매트리스",
+     "fee": 11000,
+     "note": "2인용 2단 매트리스 15,000원"
+    }
+   },
+   "bedframe": {
+    "single": {
+     "label": "침대 1인용 매트리스 틀",
+     "fee": 6000,
+     "note": ""
+    },
+    "double": {
+     "label": "침대 2인용 매트리스 틀",
+     "fee": 9000,
+     "note": "플라스틱 재질 6,000원"
+    }
+   },
+   "wardrobe": {
+    "90": {
+     "label": "장농 90cm 1쪽당",
+     "fee": 10000,
+     "note": "90cm 미만 8,000원"
+    },
+    "120": {
+     "label": "장농 120cm 1쪽당",
+     "fee": 15000,
+     "note": ""
+    }
+   },
+   "refrigerator": {
+    "small": {
+     "label": "냉장고 300ℓ 미만",
+     "fee": 5000,
+     "note": ""
+    },
+    "mid": {
+     "label": "냉장고 300ℓ 이상",
+     "fee": 8000,
+     "note": ""
+    },
+    "large": {
+     "label": "냉장고 500ℓ 이상",
+     "fee": 10000,
+     "note": "800ℓ 이상 15,000원"
+    }
+   },
+   "washer": {
+    "standard": {
+     "label": "세탁기 통돌이 8kg 이상",
+     "fee": 6000,
+     "note": "8kg 미만 4,000원"
+    },
+    "drum": {
+     "label": "세탁기 드럼세탁기",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "aircon": {
+    "small": {
+     "label": "에어컨 66㎡ 미만(20평 미만)",
+     "fee": 4000,
+     "note": ""
+    },
+    "large": {
+     "label": "에어컨 66㎡ 이상(20평)",
+     "fee": 6000,
+     "note": "264㎡ 이상(80평) 9,000원"
+    }
+   },
+   "airpurifier": {
+    "standard": {
+     "label": "공기청정기 높이 1m 이상",
+     "fee": 4000,
+     "note": "1m 미만 2,000원"
+    }
+   },
+   "waterpurifier": {
+    "standard": {
+     "label": "정수기 높이 1m 이상",
+     "fee": 5000,
+     "note": "1m 미만 4,000원"
+    }
+   },
+   "vacuum": {
+    "standard": {
+     "label": "청소기 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "tv": {
+    "standard": {
+     "label": "텔레비젼 42인치 이상",
+     "fee": 5000,
+     "note": "29인치 이상 4,000원"
+    }
+   },
+   "stroller": {
+    "single": {
+     "label": "유모차 모든 규격",
+     "fee": 2000,
+     "note": ""
+    },
+    "double": {
+     "label": "유모차 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "crib": {
+    "standard": {
+     "label": "유아용 침대",
+     "fee": 10000,
+     "note": ""
+    }
+   },
+   "massagechair": {
+    "standard": {
+     "label": "안마의자 대(大)",
+     "fee": 20000,
+     "note": "소(小) 15,000원"
+    }
+   },
+   "treadmill": {
+    "standard": {
+     "label": "운동기구 런닝머신",
+     "fee": 20000,
+     "note": ""
+    }
+   },
+   "bike": {
+    "adult": {
+     "label": "자전거 일반용(2발)",
+     "fee": 4000,
+     "note": ""
+    },
+    "kids": {
+     "label": "자전거 아동용(3발)",
+     "fee": 2000,
+     "note": ""
+    }
+   },
+   "piano": {
+    "upright": {
+     "label": "피아노 어프라이트",
+     "fee": 16000,
+     "note": ""
+    },
+    "grand": {
+     "label": "피아노 그랜드",
+     "fee": 25000,
+     "note": ""
+    },
+    "digital": null
+   },
+   "diningtable": {
+    "small": {
+     "label": "식탁 목재 6인용 미만",
+     "fee": 4000,
+     "note": "대리석 6인용 미만 10,000원"
+    },
+    "large": {
+     "label": "식탁 목재 6인용 이상",
+     "fee": 6000,
+     "note": "대리석 6인용 이상 15,000원"
+    }
+   },
+   "desk": {
+    "single": {
+     "label": "책상 편수, 소형",
+     "fee": 5000,
+     "note": ""
+    },
+    "double": {
+     "label": "책상 양수, 대형",
+     "fee": 7000,
+     "note": ""
+    }
+   },
+   "bidet": {
+    "standard": null
+   },
+   "smallappliance": {
+    "standard": {
+     "label": "전자레인지 모든 규격",
+     "fee": 3000,
+     "note": ""
+    }
+   },
+   "blanket": {
+    "thick": null,
+    "thin": null
+   },
+   "storage": {
+    "standard": {
+     "label": "장식장(차단스) 90cm×180cm 미만",
+     "fee": 6000,
+     "note": "90×180 이상 8,000원"
+    }
+   },
+   "light": {
+    "standard": {
+     "label": "조명기구 모든 규격",
+     "fee": 2000,
+     "note": ""
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: beorilttae
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: ""
+    startCommand: "node server.js"
+    healthCheckPath: /healthz
+    envVars:
+      - key: GENRANK_API_KEY
+        sync: false
+      - key: SITE_URL
+        sync: false
+      - key: NODE_VERSION
+        value: "22"

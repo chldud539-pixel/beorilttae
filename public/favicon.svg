@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="6" fill="#1C1F21"/>
+  <rect x="8" y="10" width="48" height="44" rx="2" fill="#FBF9F3"/>
+  <path d="M8 15c4 0 4 4 8 4s4-4 8-4 4 4 8 4 4-4 8-4 4 4 8 4 4-4 8-4 4 4 8 4" fill="none" stroke="#C84B31" stroke-width="2"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Noto Serif KR, serif" font-size="25" font-weight="900" fill="#1C1F21">얼마</text>
+  <circle cx="49" cy="43" r="3" fill="#C84B31"/>
+</svg>

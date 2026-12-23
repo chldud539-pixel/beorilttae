@@ -1,0 +1,20 @@
+{
+  "name": "beorilttae",
+  "version": "1.0.0",
+  "description": "버릴 때 얼마? — AI가 1위로 추천한 가구·가전의 대형폐기물 수수료와 1599-0903 폐가전 무상방문수거 자격을 계산하는 Node.js 무의존성 SSR 웹 서비스",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/",
+    "sync": "node scripts/sync-genrank.js",
+    "verify:data": "node scripts/verify-data.js",
+    "build:og": "python3 scripts/build-og.py"
+  },
+  "keywords": ["genrank", "ssr", "대형폐기물", "폐가전", "무상수거", "1599-0903"],
+  "license": "MIT"
+}

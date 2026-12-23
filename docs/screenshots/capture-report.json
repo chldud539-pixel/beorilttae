@@ -1,0 +1,147 @@
+{
+  "base": "http://127.0.0.1:59115",
+  "screenshots": [
+    {
+      "file": "docs/screenshots/home-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 478369
+    },
+    {
+      "file": "docs/screenshots/home-desktop-fold.png",
+      "width": 1280,
+      "full_page": false,
+      "bytes": 123635
+    },
+    {
+      "file": "docs/screenshots/receipt-free-desktop.png",
+      "width": 1280,
+      "full_page": false,
+      "bytes": 125059
+    },
+    {
+      "file": "docs/screenshots/cart-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 522778
+    },
+    {
+      "file": "docs/screenshots/item-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 386344
+    },
+    {
+      "file": "docs/screenshots/item-refrigerator-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 412283
+    },
+    {
+      "file": "docs/screenshots/region-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 451924
+    },
+    {
+      "file": "docs/screenshots/category-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 295410
+    },
+    {
+      "file": "docs/screenshots/brand-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 178031
+    },
+    {
+      "file": "docs/screenshots/compare-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 633773
+    },
+    {
+      "file": "docs/screenshots/about-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 510246
+    },
+    {
+      "file": "docs/screenshots/items-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 240031
+    },
+    {
+      "file": "docs/screenshots/regions-desktop.png",
+      "width": 1280,
+      "full_page": true,
+      "bytes": 167020
+    },
+    {
+      "file": "docs/screenshots/home-mobile.png",
+      "width": 390,
+      "full_page": true,
+      "bytes": 927672
+    },
+    {
+      "file": "docs/screenshots/home-mobile-fold.png",
+      "width": 390,
+      "full_page": false,
+      "bytes": 124383
+    },
+    {
+      "file": "docs/screenshots/item-mobile.png",
+      "width": 390,
+      "full_page": true,
+      "bytes": 819545
+    },
+    {
+      "file": "docs/screenshots/cart-mobile.png",
+      "width": 390,
+      "full_page": true,
+      "bytes": 977006
+    },
+    {
+      "file": "docs/screenshots/region-mobile.png",
+      "width": 390,
+      "full_page": true,
+      "bytes": 819312
+    },
+    {
+      "file": "docs/screenshots/compare-mobile.png",
+      "width": 390,
+      "full_page": true,
+      "bytes": 1165556
+    }
+  ],
+  "checks": [
+    "picker → partial SSR receipt swap (refrigerator/haeundae) OK",
+    "add to cart → POST /api/cart render + localStorage OK",
+    "small appliance x5 → 1599-0903 bulk5 free rule OK",
+    "cart persists across reload (localStorage) OK",
+    "shared cart URL SSR totals (22,000 / 14,000 / 8,000) OK",
+    "390px home: no horizontal overflow",
+    "390px /item/refrigerator?region=cheonan&variant=large: no horizontal overflow",
+    "390px /?region=cheonan&items=sofa:3:1,mattress:double:1,refrigerator:large:1,stroller:single:1: no horizontal overflow",
+    "390px /region/cheonan: no horizontal overflow",
+    "390px /compare: no horizontal overflow"
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "health": {
+    "ok": true,
+    "week": "2026-12-20",
+    "categories": 18,
+    "items": 24,
+    "regions": 10,
+    "lastCheckAt": null,
+    "lastCheckError": null,
+    "cachedWeeks": [
+      "2026-12-20"
+    ],
+    "loadError": null
+  },
+  "ok": true
+}

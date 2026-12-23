@@ -1,0 +1,21 @@
+# 비밀값 — API 키는 환경변수로만. 절대 커밋하지 않는다.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+GENRANK_API_KEY*
+
+# 로컬
+node_modules/
+.DS_Store
+npm-debug.log*
+coverage/
+.tmp/
+tmp/
+logs/
+*.log
+
+# 로컬 캐시/편집기
+.vscode/
+.idea/
