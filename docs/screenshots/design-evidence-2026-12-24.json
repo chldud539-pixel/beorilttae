@@ -1,0 +1,1499 @@
+{
+  "capturedAt": "2026-12-24T22:12:16+09:00",
+  "base": "https://beorilttae.onrender.com",
+  "browser": "Chromium headless (Playwright)",
+  "screenshots": [
+    {
+      "file": "docs/screenshots/mobile-home.png",
+      "clip": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 1035
+      },
+      "fullPage": false,
+      "bytes": 154233
+    },
+    {
+      "file": "docs/screenshots/mobile-receipt-free.png",
+      "clip": {
+        "x": 0,
+        "y": 160,
+        "width": 390,
+        "height": 2029
+      },
+      "fullPage": false,
+      "bytes": 332779
+    },
+    {
+      "file": "docs/screenshots/mobile-cart.png",
+      "clip": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 2016
+      },
+      "fullPage": false,
+      "bytes": 261188
+    },
+    {
+      "file": "docs/screenshots/mobile-compare.png",
+      "clip": [
+        {
+          "x": 0,
+          "y": 2057,
+          "width": 390,
+          "height": 126
+        },
+        {
+          "x": 0,
+          "y": 2329,
+          "width": 390,
+          "height": 231
+        },
+        {
+          "x": 0,
+          "y": 2560,
+          "width": 390,
+          "height": 470
+        },
+        {
+          "x": 0,
+          "y": 5652,
+          "width": 390,
+          "height": 276
+        }
+      ],
+      "composite": true,
+      "note": "real live captures at 390px; crop 3 = table container scrolled to its right edge to show the 13x column",
+      "bytes": 234927
+    },
+    {
+      "file": "docs/screenshots/desktop-home.png",
+      "clip": null,
+      "fullPage": true,
+      "bytes": 502137
+    }
+  ],
+  "mobile": {
+    "home": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 6324,
+      "overflowPx": 0,
+      "dpr": 2,
+      "fonts": {
+        "bodyComputed": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+        "h1Computed": "\"Noto Serif KR\", \"Nanum Myeongjo\", Batang, AppleMyungjo, serif",
+        "bodySize": "15.5px",
+        "bodyLineHeight": "25.11px",
+        "h1Size": "36.66px",
+        "checks": {
+          "Pretendard": true,
+          "NotoSansKR": true,
+          "NotoSerifKR": true
+        }
+      },
+      "colors": {
+        "bodyBackground": "rgb(244, 241, 234)",
+        "bodyColor": "rgb(28, 31, 33)",
+        "muted": "rgb(59, 63, 65)",
+        "rustLink": "rgb(28, 31, 33)"
+      },
+      "padding": {
+        "main": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px 14px 50px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "hero": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "18px 0px 14px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "picker": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "14px 0px 20px",
+          "margin": "18px 0px 22px",
+          "borderRadius": "0px"
+        },
+        "receipt": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgb(251, 249, 243)",
+          "padding": "0px 0px 22px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "receiptPerf": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 4px",
+          "borderRadius": "0px"
+        },
+        "cartSlot": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 56px",
+          "borderRadius": "0px"
+        }
+      },
+      "layout": {
+        "masthead": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 138
+        },
+        "hero": {
+          "x": 14,
+          "y": 138,
+          "w": 362,
+          "h": 388
+        },
+        "picker": {
+          "x": 14,
+          "y": 544,
+          "w": 362,
+          "h": 475
+        },
+        "receipt": {
+          "x": 14,
+          "y": 1101,
+          "w": 362,
+          "h": 1351
+        },
+        "workbench": {
+          "x": 14,
+          "y": 1101,
+          "w": 362,
+          "h": 1969
+        },
+        "cartSlot": {
+          "x": 14,
+          "y": 3120,
+          "w": 362,
+          "h": 355
+        },
+        "findings": {
+          "x": 14,
+          "y": 2486,
+          "w": 362,
+          "h": 415
+        },
+        "leaderboard": {
+          "x": 14,
+          "y": 3531,
+          "w": 362,
+          "h": 1348
+        },
+        "main": {
+          "x": 0,
+          "y": 138,
+          "w": 390,
+          "h": 5334
+        }
+      },
+      "touchTargets": [
+        {
+          "sel": "#pick-item",
+          "text": "패브릭 소파\n매트리스\n침대 프레임\n장",
+          "w": 362,
+          "h": 49
+        },
+        {
+          "sel": "#pick-variant",
+          "text": "1인용\n2인용\n3인용\n4인용 이상",
+          "w": 362,
+          "h": 49
+        },
+        {
+          "sel": "#pick-region",
+          "text": "충남 천안시\n서울 강남구\n서울 마포구",
+          "w": 362,
+          "h": 49
+        },
+        {
+          "sel": "[data-add-to-cart]",
+          "text": "장바구니에 담기",
+          "w": 144,
+          "h": 50
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "품목 24",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "지역 10",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "비교 데이터",
+          "w": 80,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "출처·방법",
+          "w": 68,
+          "h": 33
+        },
+        {
+          "sel": "footer a",
+          "text": "패브릭 소파",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "매트리스",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "냉장고",
+          "w": 36,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "안마의자",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "전체 24품목 →",
+          "w": 77,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "충남 천안시",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 강남구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 마포구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "부산 해운대구",
+          "w": 74,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "10개 지자체 전체 →",
+          "w": 103,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "지자체 간 차이·발견",
+          "w": 104,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "출처·수집 기준일",
+          "w": 89,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "데이터 상태",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "GenRank.com ↗",
+          "w": 86,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "1599-0903 수거기준 ↗",
+          "w": 119,
+          "h": 13
+        }
+      ],
+      "externalRequests": 0,
+      "resourceCount": 2,
+      "platformFonts": {
+        "h1": [
+          {
+            "familyName": "Noto Sans CJK KR",
+            "glyphCount": 16
+          },
+          {
+            "familyName": "FreeSerif",
+            "glyphCount": 9
+          }
+        ],
+        "body": [
+          {
+            "familyName": "FreeSerif",
+            "glyphCount": 35
+          },
+          {
+            "familyName": "Noto Sans CJK KR",
+            "glyphCount": 64
+          }
+        ],
+        "button": [
+          {
+            "familyName": "Noto Sans CJK KR",
+            "glyphCount": 7
+          },
+          {
+            "familyName": "FreeSerif",
+            "glyphCount": 1
+          }
+        ]
+      }
+    },
+    "receiptFree": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 4994,
+      "overflowPx": 0,
+      "dpr": 2,
+      "fonts": {
+        "bodyComputed": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+        "h1Computed": "\"Noto Serif KR\", \"Nanum Myeongjo\", Batang, AppleMyungjo, serif",
+        "bodySize": "15.5px",
+        "bodyLineHeight": "25.11px",
+        "h1Size": "33.54px",
+        "checks": {
+          "Pretendard": true,
+          "NotoSansKR": true,
+          "NotoSerifKR": true
+        }
+      },
+      "colors": {
+        "bodyBackground": "rgb(244, 241, 234)",
+        "bodyColor": "rgb(28, 31, 33)",
+        "muted": "rgb(59, 63, 65)",
+        "rustLink": "rgb(28, 31, 33)"
+      },
+      "padding": {
+        "main": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px 14px 50px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "hero": null,
+        "picker": null,
+        "receipt": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgb(251, 249, 243)",
+          "padding": "0px 0px 22px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "receiptPerf": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 4px",
+          "borderRadius": "0px"
+        },
+        "cartSlot": null
+      },
+      "layout": {
+        "masthead": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 138
+        },
+        "hero": null,
+        "picker": null,
+        "receipt": {
+          "x": 14,
+          "y": 782,
+          "w": 362,
+          "h": 1391
+        },
+        "workbench": null,
+        "cartSlot": null,
+        "findings": null,
+        "leaderboard": null,
+        "main": {
+          "x": 0,
+          "y": 138,
+          "w": 390,
+          "h": 4004
+        }
+      },
+      "touchTargets": [
+        {
+          "sel": "[data-add-to-cart]",
+          "text": "장바구니에 담기",
+          "w": 144,
+          "h": 50
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "품목 24",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "지역 10",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "비교 데이터",
+          "w": 80,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "출처·방법",
+          "w": 68,
+          "h": 33
+        },
+        {
+          "sel": "footer a",
+          "text": "패브릭 소파",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "매트리스",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "냉장고",
+          "w": 36,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "안마의자",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "전체 24품목 →",
+          "w": 77,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "충남 천안시",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 강남구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 마포구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "부산 해운대구",
+          "w": 74,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "10개 지자체 전체 →",
+          "w": 103,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "지자체 간 차이·발견",
+          "w": 104,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "출처·수집 기준일",
+          "w": 89,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "데이터 상태",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "GenRank.com ↗",
+          "w": 86,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "1599-0903 수거기준 ↗",
+          "w": 119,
+          "h": 13
+        }
+      ],
+      "externalRequests": 0,
+      "resourceCount": 2,
+      "receiptChecks": {
+        "hasZeroWon": true,
+        "hasFreePickup": true,
+        "hasPaymentNotice": false,
+        "headline": "예상 낼 돈  0 원  세탁기는 1599-0903 무상방문수거 대상입니다. 세탁기는 1대부터 1599-0903 무상방문수거 대상입니다(일반·드럼·탈수기 포함).  무상수거 0원"
+      }
+    },
+    "cart": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 7425,
+      "overflowPx": 0,
+      "dpr": 2,
+      "fonts": {
+        "bodyComputed": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+        "h1Computed": "\"Noto Serif KR\", \"Nanum Myeongjo\", Batang, AppleMyungjo, serif",
+        "bodySize": "15.5px",
+        "bodyLineHeight": "25.11px",
+        "h1Size": "36.66px",
+        "checks": {
+          "Pretendard": true,
+          "NotoSansKR": true,
+          "NotoSerifKR": true
+        }
+      },
+      "colors": {
+        "bodyBackground": "rgb(244, 241, 234)",
+        "bodyColor": "rgb(28, 31, 33)",
+        "muted": "rgb(59, 63, 65)",
+        "rustLink": "rgb(28, 31, 33)"
+      },
+      "padding": {
+        "main": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px 14px 50px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "hero": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "18px 0px 14px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "picker": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "14px 0px 20px",
+          "margin": "18px 0px 22px",
+          "borderRadius": "0px"
+        },
+        "receipt": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgb(251, 249, 243)",
+          "padding": "0px 0px 22px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "receiptPerf": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 4px",
+          "borderRadius": "0px"
+        },
+        "cartSlot": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 56px",
+          "borderRadius": "0px"
+        }
+      },
+      "layout": {
+        "masthead": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 138
+        },
+        "hero": {
+          "x": 14,
+          "y": 138,
+          "w": 362,
+          "h": 388
+        },
+        "picker": {
+          "x": 14,
+          "y": 2057,
+          "w": 362,
+          "h": 475
+        },
+        "receipt": {
+          "x": 14,
+          "y": 2614,
+          "w": 362,
+          "h": 1351
+        },
+        "workbench": {
+          "x": 14,
+          "y": 2614,
+          "w": 362,
+          "h": 1969
+        },
+        "cartSlot": {
+          "x": 14,
+          "y": 526,
+          "w": 362,
+          "h": 1474
+        },
+        "findings": {
+          "x": 14,
+          "y": 3998,
+          "w": 362,
+          "h": 415
+        },
+        "leaderboard": {
+          "x": 14,
+          "y": 4632,
+          "w": 362,
+          "h": 1348
+        },
+        "main": {
+          "x": 0,
+          "y": 138,
+          "w": 390,
+          "h": 6436
+        }
+      },
+      "touchTargets": [
+        {
+          "sel": "#pick-item",
+          "text": "패브릭 소파\n매트리스\n침대 프레임\n장",
+          "w": 362,
+          "h": 49
+        },
+        {
+          "sel": "#pick-variant",
+          "text": "1인용\n2인용\n3인용\n4인용 이상",
+          "w": 362,
+          "h": 49
+        },
+        {
+          "sel": "#pick-region",
+          "text": "충남 천안시\n서울 강남구\n서울 마포구",
+          "w": 362,
+          "h": 49
+        },
+        {
+          "sel": "[data-add-to-cart]",
+          "text": "장바구니에 담기",
+          "w": 144,
+          "h": 50
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "품목 24",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "지역 10",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "비교 데이터",
+          "w": 80,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "출처·방법",
+          "w": 68,
+          "h": 33
+        },
+        {
+          "sel": "footer a",
+          "text": "패브릭 소파",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "매트리스",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "냉장고",
+          "w": 36,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "안마의자",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "전체 24품목 →",
+          "w": 77,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "충남 천안시",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 강남구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 마포구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "부산 해운대구",
+          "w": 74,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "10개 지자체 전체 →",
+          "w": 103,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "지자체 간 차이·발견",
+          "w": 104,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "출처·수집 기준일",
+          "w": 89,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "데이터 상태",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "GenRank.com ↗",
+          "w": 86,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "1599-0903 수거기준 ↗",
+          "w": 119,
+          "h": 13
+        }
+      ],
+      "externalRequests": 0,
+      "resourceCount": 2,
+      "cartChecks": {
+        "cartSlotTop": 526,
+        "pickerTopAfterCart": 2057,
+        "cartText": "한 번에 버리기 영수증 · 충남 천안시 담은 4개 품목 실제 낼 돈 14,000원 패브릭 소파 3인용 × 1 스티커 4,000원 — 4,000원 매트리스 2인용(더블·퀸) × 1 스티커 8,000원 — 8,000원 냉장고 500L 이상 × 1 무상 0원 8,000원 −8,000원 0원 유모차 1인용 × 1 스티커 2,000원 — 2,000원 스티커로 다 냈다면 22,000원 −8,000원 14,000원 무상수거로 아끼는 돈 8"
+      }
+    },
+    "compare": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 7591,
+      "overflowPx": 0,
+      "dpr": 2,
+      "fonts": {
+        "bodyComputed": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+        "h1Computed": "\"Noto Serif KR\", \"Nanum Myeongjo\", Batang, AppleMyungjo, serif",
+        "bodySize": "15.5px",
+        "bodyLineHeight": "25.11px",
+        "h1Size": "33.54px",
+        "checks": {
+          "Pretendard": true,
+          "NotoSansKR": true,
+          "NotoSerifKR": true
+        }
+      },
+      "colors": {
+        "bodyBackground": "rgb(244, 241, 234)",
+        "bodyColor": "rgb(28, 31, 33)",
+        "muted": "rgb(59, 63, 65)",
+        "rustLink": null
+      },
+      "padding": {
+        "main": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "15.5px",
+          "lineHeight": "25.11px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px 14px 50px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "hero": null,
+        "picker": null,
+        "receipt": null,
+        "receiptPerf": null,
+        "cartSlot": null
+      },
+      "layout": {
+        "masthead": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 138
+        },
+        "hero": null,
+        "picker": null,
+        "receipt": null,
+        "workbench": null,
+        "cartSlot": null,
+        "findings": null,
+        "leaderboard": null,
+        "main": {
+          "x": 0,
+          "y": 138,
+          "w": 390,
+          "h": 6601
+        }
+      },
+      "touchTargets": [
+        {
+          "sel": ".top-nav a",
+          "text": "품목 24",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "지역 10",
+          "w": 57,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "비교 데이터",
+          "w": 80,
+          "h": 33
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "출처·방법",
+          "w": 68,
+          "h": 33
+        },
+        {
+          "sel": "footer a",
+          "text": "패브릭 소파",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "매트리스",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "냉장고",
+          "w": 36,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "안마의자",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "전체 24품목 →",
+          "w": 77,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "충남 천안시",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 강남구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 마포구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "부산 해운대구",
+          "w": 74,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "10개 지자체 전체 →",
+          "w": 103,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "지자체 간 차이·발견",
+          "w": 104,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "출처·수집 기준일",
+          "w": 89,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "데이터 상태",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "GenRank.com ↗",
+          "w": 86,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "1599-0903 수거기준 ↗",
+          "w": 119,
+          "h": 13
+        }
+      ],
+      "externalRequests": 0,
+      "resourceCount": 2,
+      "sections": [
+        {
+          "tag": "HEADER",
+          "cls": "page-head",
+          "y": 138,
+          "h": 322,
+          "head": "데이터 기반 발견  같은 물건, 동네마다 얼마나 다를까  GenRank.com 2026"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "compare-block",
+          "y": 488,
+          "h": 1791,
+          "head": "발견 01 AI 1위 추천 18개 카테고리 중 6개만 '스티커 0원'  1위 브랜드가 "
+        },
+        {
+          "tag": "SECTION",
+          "cls": "compare-block",
+          "y": 2329,
+          "h": 2592,
+          "head": "발견 02 같은 규격인데 최대 13배 차이 (무상수거 품목도 원형을 훼손해 스티커로 살"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "compare-block",
+          "y": 4971,
+          "h": 643,
+          "head": "발견 03 원형 훼손하면 0원이 아니라 최대 16,000원으로 바뀝니다  1599-09"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "compare-block",
+          "y": 5664,
+          "h": 597,
+          "head": "발견 04 청소기·비데는 5개를 모으면 0원이 됩니다  청소기·전기비데·전자레인지·선풍"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "compare-method",
+          "y": 6311,
+          "h": 378,
+          "head": "계산 기준 어떻게 비교했나 GenRank.com 한국어 에디션 2026-12-20(방법"
+        }
+      ],
+      "spread13row": {
+        "y": 2593,
+        "h": 62
+      },
+      "zeroNote": {
+        "y": 2081,
+        "h": 78,
+        "text": "표의 0원은 지자체 자체 무상수거(0원) 품목입니다 — 강남구(청소기·로봇청소기), 마포구(청소기·로봇청소기·비데), 송파구(청소기·로봇청소기). 1599-0903 무상방문수거와 별개로 지자체가 직접 수거하는 품목이라, 나머지 지자체"
+      },
+      "vacuumLine": {
+        "y": 5762,
+        "h": 126,
+        "text": "청소기·전기비데·전자레인지·선풍기 등 소형 폐가전은 단독으로는 1599-0903이 받지 않지만, 5개 이상 동시에 내면 무상수거합니다. 청소기 단독 스티커는 1,000원(수성구)~3,000원(유성구)입니다. 강남구·마포구·송파구는 자체 무상수거라 0원입니다."
+      },
+      "tableWraps": [
+        {
+          "clientWidth": 362,
+          "scrollWidth": 376
+        },
+        {
+          "clientWidth": 362,
+          "scrollWidth": 662
+        },
+        {
+          "clientWidth": 362,
+          "scrollWidth": 481
+        }
+      ]
+    }
+  },
+  "desktop": {
+    "home": {
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "scrollHeight": 3895,
+      "overflowPx": 0,
+      "dpr": 1,
+      "fonts": {
+        "bodyComputed": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+        "h1Computed": "\"Noto Serif KR\", \"Nanum Myeongjo\", Batang, AppleMyungjo, serif",
+        "bodySize": "16px",
+        "bodyLineHeight": "25.92px",
+        "h1Size": "71.68px",
+        "checks": {
+          "Pretendard": true,
+          "NotoSansKR": true,
+          "NotoSerifKR": true
+        }
+      },
+      "colors": {
+        "bodyBackground": "rgb(244, 241, 234)",
+        "bodyColor": "rgb(28, 31, 33)",
+        "muted": "rgb(59, 63, 65)",
+        "rustLink": "rgb(28, 31, 33)"
+      },
+      "padding": {
+        "main": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "25.92px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px 28px 80px",
+          "margin": "0px 30px",
+          "borderRadius": "0px"
+        },
+        "hero": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "25.92px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "42px 0px 28px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "picker": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "25.92px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "18px 0px 20px",
+          "margin": "28px 0px 30px",
+          "borderRadius": "0px"
+        },
+        "receipt": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "25.92px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgb(251, 249, 243)",
+          "padding": "0px 0px 22px",
+          "margin": "0px",
+          "borderRadius": "0px"
+        },
+        "receiptPerf": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "25.92px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 4px",
+          "borderRadius": "0px"
+        },
+        "cartSlot": {
+          "fontFamily": "Pretendard, \"Noto Sans KR\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Apple SD Gothic Neo\", sans-serif",
+          "fontSize": "16px",
+          "lineHeight": "25.92px",
+          "fontWeight": "400",
+          "color": "rgb(28, 31, 33)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "0px",
+          "margin": "0px 0px 56px",
+          "borderRadius": "0px"
+        }
+      },
+      "layout": {
+        "masthead": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 107
+        },
+        "hero": {
+          "x": 58,
+          "y": 107,
+          "w": 1164,
+          "h": 439
+        },
+        "picker": {
+          "x": 58,
+          "y": 574,
+          "w": 1164,
+          "h": 174
+        },
+        "receipt": {
+          "x": 58,
+          "y": 818,
+          "w": 721,
+          "h": 1004
+        },
+        "workbench": {
+          "x": 58,
+          "y": 818,
+          "w": 1164,
+          "h": 1004
+        },
+        "cartSlot": {
+          "x": 58,
+          "y": 1872,
+          "w": 1164,
+          "h": 243
+        },
+        "findings": {
+          "x": 813,
+          "y": 818,
+          "w": 409,
+          "h": 455
+        },
+        "leaderboard": {
+          "x": 58,
+          "y": 2171,
+          "w": 1164,
+          "h": 920
+        },
+        "main": {
+          "x": 30,
+          "y": 107,
+          "w": 1220,
+          "h": 3365
+        }
+      },
+      "touchTargets": [
+        {
+          "sel": "#pick-item",
+          "text": "패브릭 소파\n매트리스\n침대 프레임\n장",
+          "w": 402,
+          "h": 49
+        },
+        {
+          "sel": "#pick-variant",
+          "text": "1인용\n2인용\n3인용\n4인용 이상",
+          "w": 287,
+          "h": 49
+        },
+        {
+          "sel": "#pick-region",
+          "text": "충남 천안시\n서울 강남구\n서울 마포구",
+          "w": 316,
+          "h": 49
+        },
+        {
+          "sel": "[data-add-to-cart]",
+          "text": "장바구니에 담기",
+          "w": 144,
+          "h": 50
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "품목 24",
+          "w": 63,
+          "h": 36
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "지역 10",
+          "w": 63,
+          "h": 36
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "비교 데이터",
+          "w": 85,
+          "h": 36
+        },
+        {
+          "sel": ".top-nav a",
+          "text": "출처·방법",
+          "w": 73,
+          "h": 36
+        },
+        {
+          "sel": "footer a",
+          "text": "패브릭 소파",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "매트리스",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "냉장고",
+          "w": 36,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "안마의자",
+          "w": 47,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "전체 24품목 →",
+          "w": 77,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "충남 천안시",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 강남구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "서울 마포구",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "부산 해운대구",
+          "w": 74,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "10개 지자체 전체 →",
+          "w": 103,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "지자체 간 차이·발견",
+          "w": 103,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "출처·수집 기준일",
+          "w": 89,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "데이터 상태",
+          "w": 62,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "GenRank.com ↗",
+          "w": 85,
+          "h": 13
+        },
+        {
+          "sel": "footer a",
+          "text": "1599-0903 수거기준 ↗",
+          "w": 121,
+          "h": 13
+        }
+      ],
+      "externalRequests": 0,
+      "resourceCount": 2
+    }
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "contrast": {
+    "bodyInkOnPaper": {
+      "fg": "rgb(28, 31, 33)",
+      "bg": "rgb(244, 241, 234)",
+      "ratio": 14.69
+    },
+    "heroLeadOnPaper": {
+      "fg": "rgb(59, 63, 65)",
+      "bg": "rgb(244, 241, 234)",
+      "ratio": 9.43
+    },
+    "cssVariables": {
+      "--paper": "#F4F1EA",
+      "--paper-light": "#FBF9F3",
+      "--ink": "#1C1F21",
+      "--ink-2": "#3B3F41",
+      "--muted": "#6B6A62",
+      "--rust": "#C84B31",
+      "--green": "#1F6E4A",
+      "--green-deep": "#155237"
+    },
+    "namedPairs": {
+      "ink #1C1F21 on paper #F4F1EA": 14.69,
+      "ink-2 #3B3F41 on paper #F4F1EA": 9.43,
+      "muted #6B6A62 on paper #F4F1EA": 4.82,
+      "white on rust #C84B31": 4.66,
+      "green-deep #155237 on paper #F4F1EA": 8.12,
+      "green #1F6E4A on paper #F4F1EA": 5.5
+    }
+  },
+  "ok": true
+}

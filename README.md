@@ -50,6 +50,38 @@ python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린
 
 ## 2. 주요 화면
 
+### 라이브 실캡처 — 모바일 390×844 (DPR 2) · 데스크톱 1280×900
+
+2026-12-24 22:12 KST에 **배포 중인 라이브 사이트**(`https://beorilttae.onrender.com`)를 Chromium(Playwright)으로 직접 열어 캡처한 화면입니다. 스크립트는 [`scripts/capture-live-evidence.py`](scripts/capture-live-evidence.py), 실측치는 [`docs/screenshots/design-evidence-2026-12-24.json`](docs/screenshots/design-evidence-2026-12-24.json)에 그대로 기록했습니다.
+
+**① 모바일 홈 — 첫 화면(마스트헤드·히어로) + 계산기** `docs/screenshots/mobile-home.png` (390×1035 CSS px @2x)
+
+![모바일 홈 — 상단과 계산기](docs/screenshots/mobile-home.png)
+
+- 390px 폭에서 좌우 14px 거터 · 콘텐츠 362px. 히어로(138–526px) 아래 계산기 선택기가 544px부터 첫 화면 안에 들어오고, 품목·규격·동네 선택기 3개는 각 362×49px, 「영수증 뽑기」 버튼은 높이 50px입니다.
+
+**② 모바일 0원 무상수거 영수증 — `/item/washer?region=haeundae&variant=drum`** `docs/screenshots/mobile-receipt-free.png` (390×2029)
+
+![모바일 0원 무상수거 영수증](docs/screenshots/mobile-receipt-free.png)
+
+- 부산 해운대구 드럼세탁기: 지자체 스티커 26,000원 대신 1599-0903 무상방문수거로 **0원**. 0원 영수증에서는 지자체 결제 안내(현금·카드·계좌이체)를 숨기고(`hasPaymentNotice: false`), 「무상수거 0원」 녹색 도장 · 「무상수거로 아끼는 돈 26,000원」 · GenRank 대형 가전 1위 LG전자(112.6점)를 함께 보여 줍니다.
+
+**③ 모바일 공유 장바구니 — `/?region=cheonan&items=sofa:3:1,mattress:double:1,refrigerator:large:1,stroller:single:1`** `docs/screenshots/mobile-cart.png` (390×2016)
+
+![모바일 공유 장바구니](docs/screenshots/mobile-cart.png)
+
+- 공유 링크로 들어오면 장바구니가 히어로 바로 아래 **y=526px**에 나타나고(선택기 y=2057px보다 위), 4개 품목이 **가로 스크롤 없이 세로 카드**로 쌓입니다. 스티커 22,000원 → 무상 8,000원 절약 → 실제 낼 돈 14,000원.
+
+**④ 모바일 `/compare` — 13배 차이 · 자체 무상 각주 · 청소기 1,000원~3,000원** `docs/screenshots/mobile-compare.png`
+
+![모바일 비교 데이터](docs/screenshots/mobile-compare.png)
+
+- 같은 390px 실캡처 4구간을 세로로 이어 붙인 이미지입니다: ① 「표의 0원은 지자체 자체 무상수거(0원) 품목입니다 — 강남구·마포구·송파구…」 각주 ② 「같은 규격인데 최대 13배 차이」 제목·설명 ③ 13배 표 첫 행(드럼세탁기 천안시 2,000원 → 해운대구 26,000원, 차액 24,000원, **13배**, 10곳 평균 7,600원) ④ 「청소기 단독 스티커는 **1,000원(수성구)~3,000원(유성구)**」. 표는 `.table-wrap` 컨테이너 안에서만 좌우 스와이프되므로(표 폭 662px vs 화면 362px) 페이지 자체 가로 넘침은 0px이고, ③은 표를 오른쪽 끝까지 민 상태입니다.
+
+**⑤ 데스크톱 홈 1280×900 전체** `docs/screenshots/desktop-home.png` (전체 높이 3895px)
+
+![데스크톱 홈](docs/screenshots/desktop-home.png)
+
 ### 데스크톱 (1280px)
 
 | 홈 — 품목·동네 선택 → 즉시 영수증 | 장바구니 합산 — 이사 한 번에 버리기 |
@@ -78,7 +110,7 @@ python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린
 |---|---|---|
 | ![장바구니 모바일](docs/screenshots/cart-mobile.png) | ![지역 모바일](docs/screenshots/region-mobile.png) | ![비교 모바일](docs/screenshots/compare-mobile.png) |
 
-전체 스크린샷 목록과 브라우저 검증 결과: [`docs/screenshots/`](docs/screenshots/) · [`docs/screenshots/capture-report.json`](docs/screenshots/capture-report.json)
+전체 스크린샷 목록과 브라우저 검증 결과: [`docs/screenshots/`](docs/screenshots/) · [`docs/screenshots/capture-report.json`](docs/screenshots/capture-report.json) · [`docs/screenshots/design-evidence-2026-12-24.json`](docs/screenshots/design-evidence-2026-12-24.json)
 
 ### og:image (1200×630 PNG, 224장)
 
@@ -207,13 +239,22 @@ node --test  →  tests 53 · pass 53 · fail 0
 
 ### 실제 브라우저 검증 (`scripts/capture-screenshots.py`)
 
-- Chromium(Playwright)으로 1280×900 / 390×844(DPR 2)에서 19장 스크린샷 캡처
+- Chromium(Playwright)으로 1280×900 / 390×844(DPR 2)에서 19장 스크린샷 캡처(로컬 서버) + 라이브 실캡처 5장(아래 항목)
 - 품목·규격·동네 변경 → `/?partial=receipt` 교체 및 URL 갱신
 - 장바구니 담기 → `POST /api/cart` → localStorage 저장 → 새로고침 후 유지
 - 소형가전 5개 담기 → 1599-0903 다량배출 0원 규칙 반영
 - 공유 URL SSR 합계(22,000 / 14,000 / 8,000)
 - 390px 전 페이지 가로 스크롤 없음(`scrollWidth <= innerWidth`), 콘솔·페이지 오류 0건
 - 결과: `docs/screenshots/capture-report.json`
+
+### 라이브 실캡처 검증 (`scripts/capture-live-evidence.py`)
+
+- 배포 주소(`https://beorilttae.onrender.com`)를 Chromium(Playwright)으로 열어 390×844(DPR 2) 모바일 4화면과 1280×900 데스크톱 홈을 캡처 — `docs/screenshots/mobile-home.png` · `mobile-receipt-free.png` · `mobile-cart.png` · `mobile-compare.png` · `desktop-home.png`
+- 가로 넘침 실측: 홈 `scrollWidth 390 = innerWidth 390`(0px), 0원 영수증 390, 공유 장바구니 390, `/compare` 390, 데스크톱 1280=1280
+- 0원 영수증(`/item/washer?region=haeundae&variant=drum`): `무상수거`·`0원` 있고 결제 안내(현금·카드·계좌이체) 없음 확인(`receiptChecks`)
+- 공유 장바구니: `#cart-slot` y=526px(선택기 y=2057px보다 위), 4품목 세로 카드, 실제 낼 돈 14,000원·절약 8,000원
+- 외부 요청 0건(리소스는 CSS 1 + JS 1 = 2건), 콘솔 오류 0 · 페이지 오류 0 · 실패 요청 0
+- 결과: `docs/screenshots/design-evidence-2026-12-24.json`
 
 ---
 
@@ -224,6 +265,21 @@ node --test  →  tests 53 · pass 53 · fail 0
 - **쓰는 것**: 실선·점선 절취선, 영수증 톱니, 회전 도장(stamp), `tabular-nums` 숫자, 신문형 괘선 표, 번호 매긴 발견 항목
 - **반응형**: 1280px+ 데스크톱 / 390px 모바일 모두 가로 스크롤 없이 동작. 700px 이하에서 첫 화면에 선택기가 바로 보이도록 히어로를 압축
 - **접근성**: 본문 건너뛰기 링크, `aria-current`, `aria-live`(영수증·장바구니 안내), 라벨 연결, 포커스 링
+
+### 디자인 실측 근거 (라이브 2026-12-24 22:12 KST — `docs/screenshots/design-evidence-2026-12-24.json`)
+
+| 항목 | 실측값 |
+|---|---|
+| 종이·잉크 | `--paper #F4F1EA` 바탕(5px 점 격자 종이 질감), `--ink #1C1F21` 본문, `--paper-light #FBF9F3` 영수증 카드, `--rust #C84B31` 스티커 적갈, `--green #1F6E4A` / `--green-deep #155237` 무상수거 0원 |
+| 명도 대비(WCAG 2.1) | 본문 `#1C1F21` on `#F4F1EA` **14.69:1**, 보조 `#3B3F41` 9.43:1, 캡션 `#6B6A62` 4.82:1, 무상 녹색 `#1F6E4A` 5.5:1 · `#155237` 8.12:1, 도장 흰 글씨 on `#C84B31` 4.66:1 — 모두 AA(4.5:1) 이상 |
+| 글꼴 | 본문 `Pretendard → Noto Sans KR → Apple SD Gothic Neo → Malgun Gothic → sans-serif`, 제목 `Noto Serif KR → Nanum Myeongjo → Batang → AppleMyungjo → serif`, 숫자 `IBM Plex Mono → DM Mono → ui-monospace → SFMono-Regular → Consolas` 고정폭. **외부 폰트·CDN 요청 0건**(페이지당 리소스 CSS 1 + JS 1 = 2건). 캡처한 헤드리스 리눅스에는 웹폰트가 없어 한글 글자가 시스템 Noto Sans CJK KR로 그려졌고(CDP `CSS.getPlatformFontsForNode`로 확인), 안드로이드·iOS·윈도우에서는 선언된 순서대로 기기 기본 글꼴이 쓰입니다 |
+| 타이포 스케일 | 모바일 본문 15.5px / 행간 25.11px(1.62), h1 36.66px(홈)·33.54px(내부). 데스크톱 본문 16px / 25.92px, h1 71.68px (`clamp()`) |
+| 여백·그리드 | 모바일 390px: 좌우 14px 거터 → 콘텐츠 362px, 선택기 margin 18px/22px · padding 14px/20px. 데스크톱 1280px: main 좌우 30px margin + 28px padding → 콘텐츠 1164px |
+| 390px 세로 카드 배열 | 공유 장바구니 `#cart-slot` 상단 y=526px(선택기 y=2057px보다 위), 장바구니 표가 품목별 세로 카드로 바뀜, 홈·0원 영수증·장바구니·비교 4화면 모두 `scrollWidth 390 = innerWidth 390`(가로 넘침 0px) |
+| 0원/유료 컬러 코딩 | 0원 무상수거 = 녹색(`verdict--free` `#1F6E4A` · `stamp--green` · `badge--free`), 스티커 유료 = 적갈(`verdict--paid` · `stamp--rust` `#9A3520` · `badge--sticker`), 5개 이상 조건부 = 호박색(`verdict--conditional` · `badge--conditional`). 0원 영수증에는 지자체 결제 안내 문단을 렌더하지 않음 |
+| 터치 타깃 | 품목·규격·동네 선택 362×49px, 「영수증 뽑기」·「장바구니에 담기」 높이 50px(44px 이상), 상단 내비 텍스트 링크 33px |
+| 접근성 | 본문 건너뛰기 링크, `aria-current`, `aria-live="polite"`(영수증·장바구니), 폼 라벨 연결, `:focus-visible` 3px 적갈 아웃라인, `font-variant-numeric: tabular-nums` |
+| 콘솔·오류 | 모바일 4화면 + 데스크톱 홈: 콘솔 오류 0 · `pageerror` 0 · 실패 요청 0 (Playwright) |
 
 ---
 
@@ -262,11 +318,12 @@ projects/beorilttae/
 │   ├── sync-genrank.js       # 수동 동기화
 │   ├── verify-data.js        # 데이터 검증
 │   ├── build-og.py           # OG 이미지 생성
-│   └── capture-screenshots.py# 390/1280 스크린샷 + 상호작용 검증
+│   ├── capture-screenshots.py# 390/1280 스크린샷 + 상호작용 검증
+│   └── capture-live-evidence.py # 라이브 390/1280 실캡처 + 디자인 실측치 JSON
 ├── tests/                    # node:test 테스트 53개
 ├── docs/
 │   ├── DATA-SOURCES.md       # 출처·기준일·수거기준 상세
-│   └── screenshots/          # PNG 19장 + capture-report.json
+│   └── screenshots/          # PNG 24장 + capture-report.json + design-evidence-2026-12-24.json
 └── README.md
 ```
 
