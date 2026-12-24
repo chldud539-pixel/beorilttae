@@ -198,6 +198,12 @@ function createApp(options) {
       if (pathname === '/status') return renderPage(res, pages.statusPage(model, genrankLib.statusSnapshot(dataDir)));
 
       let m;
+      if ((m = pathname.match(/^\/question\/([^/]+)\/?$/))) {
+        const slug = decodeURIComponent(m[1]);
+        const page = pages.questionPage(model, slug, ctx);
+        if (!page) return renderPage(res, pages.notFoundPage(model, pathname), 404);
+        return renderPage(res, page);
+      }
       if ((m = pathname.match(/^\/item\/([^/]+)\/?$/))) {
         const slug = decodeURIComponent(m[1]);
         const page = pages.itemPage(model, slug, q, ctx);

@@ -219,3 +219,92 @@ test('HTML에 API 키나 비밀값이 절대 노출되지 않는다', async () =
     assert.ok(!text.includes('GENRANK_API_KEY='), p);
   }
 });
+
+test('질문 페이지: 질문 원문·카테고리 1위·품목 비용·출처가 SSR로 들어 있다', async () => {
+  const { res, text } = await get('/question/home-furniture-best-sofa');
+  assert.equal(res.status, 200);
+  for (const s of ['패브릭 소파 좋은 브랜드 추천해 줘', '가구', '한샘', '출처: GenRank.com', '2026-12-20', '/item/sofa', '10개 지자체', 'https://www.genrank.com/ko-kr/q/home-furniture-best-sofa', 'og:image" content="https://beorilttae.example/public/og/category-products-home-furniture.png"']) {
+    assert.ok(text.includes(s), 'missing: ' + s);
+  }
+  assert.match(text, /<link rel="canonical" href="https:\/\/beorilttae\.example\/question\/home-furniture-best-sofa">/);
+  assert.ok(text.includes('<script type="application/ld+json">'));
+  const bad = await get('/question/does-not-exist');
+  assert.equal(bad.res.status, 404);
+});
+
+test('품목·카테고리 페이지의 질문 링크가 내부 /question/ 주소를 쓴다', async () => {
+  const cat = await get('/category/products-home-furniture');
+  assert.ok(cat.text.includes('href="/question/home-furniture-best-sofa"'));
+  const item = await get('/item/refrigerator');
+  assert.ok(item.text.includes('href="/question/home-appliances-major-best-refrigerator"'));
+});
+
+test('sitemap에 질문 129개가 추가되어 353 URL이 된다', async () => {
+  const { text } = await get('/sitemap.xml');
+  const locs = text.match(/<loc>/g) || [];
+  assert.equal(locs.length, 353);
+  assert.ok(text.includes('https://beorilttae.example/question/home-furniture-best-sofa'));
+});
+
+test('홈 상단: 누가·언제·왜 한 줄과 재방문 이유가 있고, 공유 장바구니는 선택기보다 위에 온다', async () => {
+  const { text } = await get('/');
+  assert.ok(text.includes('내일 이사 가는 날, 오늘 밤'));
+  assert.ok(text.includes('다시 찾아올 이유'));
+  const shared = await get('/?region=cheonan&items=sofa:3:1,mattress:double:1,refrigerator:large:1,stroller:single:1');
+  const cartIdx = shared.text.indexOf('한 번에 버리기 영수증');
+  const pickerIdx = shared.text.indexOf('id="picker"');
+  assert.ok(cartIdx > 0 && pickerIdx > 0);
+  assert.ok(cartIdx < pickerIdx, 'shared cart must come before picker');
+});
+
+test('영수증 확인일은 오늘 날짜가 아니라 지자체 수수료 확인일(2026-12-23)을 쓴다', async () => {
+  const { text } = await get('/item/sofa');
+  assert.ok(text.includes('2026년 12월 23일 확인'));
+});
+
+test('0원 무상수거 영수증에는 지자체 결제(현금·카드·계좌이체) 안내를 숨긴다', async () => {
+  const free = await get('/item/washer?region=haeundae&variant=drum');
+  assert.ok(free.text.includes('무상방문수거'));
+  assert.ok(!free.text.includes('현금·카드·계좌이체'));
+  const paid = await get('/item/sofa?region=haeundae&variant=3');
+  assert.ok(paid.text.includes('현금·카드·계좌이체'));
+});
+
+test('/status에는 서버 내부 경로를 노출하지 않고 캐시 파일명만 보여준다', async () => {
+  const { res, text } = await get('/status');
+  assert.equal(res.status, 200);
+  assert.ok(text.includes('2026-12-20.json'));
+  assert.ok(!text.includes('genrank-cache/'));
+  assert.ok(!text.includes('/opt/'));
+});
+
+test('브랜드 페이지: 조사가 맞고 버릴 품목 링크에 region=cheonan을 하드코딩하지 않는다', async () => {
+  const { text } = await get('/brand/' + encodeURIComponent('한샘'));
+  assert.ok(text.includes('한샘이 오른 카테고리'));
+  assert.ok(!text.includes('region=cheonan'));
+  assert.ok(!text.includes('한샘가'));
+});
+
+test('조사가 문장마다 받침에 맞게 적용된다(은(는)·을(를) 없음)', async () => {
+  const paths = ['/', '/items', '/regions', '/compare', '/about', '/item/sofa', '/item/refrigerator', '/item/washer', '/region/cheonan', '/category/products-home-furniture', '/brand/' + encodeURIComponent('한샘'), '/question/home-furniture-best-sofa'];
+  for (const p of paths) {
+    const { text } = await get(p);
+    assert.ok(!text.includes('은(는)'), p + ' has 은(는)');
+    assert.ok(!text.includes('을(를)'), p + ' has 을(를)');
+    assert.ok(!text.includes('이(가)'), p + ' has 이(가)');
+  }
+  const sofa = await get('/item/sofa');
+  assert.ok(sofa.text.includes('패브릭 소파를 버릴 때'));
+  const washer = await get('/item/washer');
+  assert.ok(washer.text.includes('세탁기는 <strong>1599-0903'));
+});
+
+test('비교 페이지: 청소기 가격 범위가 정렬돼 1,000~3,000원이고 0원 각주·13배 조건이 붙는다', async () => {
+  const { text } = await get('/compare');
+  assert.ok(text.includes('청소기 단독 스티커는 1,000원(수성구)~3,000원(유성구)입니다'));
+  assert.ok(!text.includes('2,000원(천안시)~2,000원'));
+  assert.ok(text.includes('표의 0원은 지자체 자체 무상수거(0원) 품목입니다'));
+  assert.ok(text.includes('무상수거 품목도 원형을 훼손해 스티커로 살 때'));
+  assert.ok(text.includes('강남구(청소기·로봇청소기)'));
+  assert.ok(text.includes('대표 품목은 카테고리별로 버릴 수 있는 품목을 하나 골라 연결한 것'));
+});

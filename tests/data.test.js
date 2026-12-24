@@ -98,3 +98,23 @@ test('지자체 간 격차: 드럼세탁기·안마의자 최댓값이 최솟값
   assert.equal(chair.min, 5000);
   assert.equal(chair.max, 29000);
 });
+
+test('청소기 단독 스티커 범위는 정렬된 최솟값~최댓값으로 계산된다', () => {
+  const ins = data.insights(model);
+  assert.equal(ins.vacuumRange.min.fee, 1000);
+  assert.equal(ins.vacuumRange.min.region.slug, 'suseong');
+  assert.equal(ins.vacuumRange.max.fee, 3000);
+  assert.equal(ins.vacuumRange.max.region.slug, 'yuseong');
+  assert.ok(ins.selfFreeRegions.gangnam.items.some((i) => i.slug === 'vacuum'));
+  assert.ok(ins.selfFreeRegions.mapo.items.some((i) => i.slug === 'bidet'));
+  assert.ok(ins.selfFreeRegions.songpa.items.some((i) => i.slug === 'vacuum'));
+});
+
+test('활성 질문 129개가 모두 유일한 slug로 질문 인덱스에 들어간다', () => {
+  assert.equal(model.questionIndex.size, 129);
+  const q = data.findQuestionEntry(model, 'home-furniture-best-sofa');
+  assert.ok(q);
+  assert.equal(q.categoryKey, 'products-home-furniture');
+  assert.equal(q.text, '패브릭 소파 좋은 브랜드 추천해 줘');
+  assert.equal(data.findQuestionEntry(model, 'no-such-question'), null);
+});

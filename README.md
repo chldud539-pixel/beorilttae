@@ -29,7 +29,7 @@ PORT=3000 SITE_URL=http://localhost:3000 node server.js
 - 테스트 / 데이터 검증 / OG 이미지 재생성:
 
 ```bash
-node --test tests/            # 단위·SSR·GenRank 동기화 테스트 38개
+node --test                   # 단위·SSR·GenRank 동기화 테스트 53개
 node scripts/verify-data.js   # 데이터 커버리지·매핑 검증
 python3 scripts/build-og.py   # 1200×630 og:image PNG 224장 재생성 (Pillow + Noto 폰트)
 python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린샷 + 상호작용 검증
@@ -99,6 +99,7 @@ python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린
 | `/region/{slug}` | 지자체 공식 수수료 전체 표, 신고 링크, 문의·수거 안내 (예: `/region/cheonan`) |
 | `/category/{key}` | GenRank 카테고리 Top 10 + 이 카테고리 품목의 버릴 때 비용 (예: `/category/products-home-furniture`) |
 | `/brand/{slug}` | GenRank 브랜드 순위 + 1위 품목 CTA (예: `/brand/한샘`) |
+| `/question/{slug}` | GenRank 활성 질문 129개 페이지: 질문 원문, 속한 카테고리 1위·상위 5개, 이 질문이 걸린 품목의 버릴 때 비용, 질문 원문 링크 (예: `/question/home-furniture-best-sofa`) |
 | `/compare` | 데이터 기반 발견: 무상수거 비율, 지자체 격차, 원형 훼손 함정, 소형가전 5개 규칙 |
 | `/about` | 출처·방법, API 엔드포인트, AI 코딩 도구 사용 명시 |
 | `/status` | GenRank 캐시·자동 갱신 상태 (키 값은 표시하지 않음) |
@@ -109,7 +110,7 @@ python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린
 ### 검색 노출
 
 - `robots.txt`: 전체 허용(`/status` 제외), sitemap 지정. `noindex` 없음.
-- `sitemap.xml`: 홈·목록·품목 24·지역 10·카테고리 18·브랜드 167·비교·출처.
+- `sitemap.xml`: 홈·목록·품목 24·지역 10·카테고리 18·브랜드 167·질문 129·비교·출처 (353 URL).
 - canonical은 `SITE_URL` 기준 절대 URL, OG 이미지는 1200×630 PNG.
 - 첫 HTML에 제목·본문·수수료·출처 링크가 전부 포함(클라이언트 렌더링 의존 없음).
 
@@ -139,9 +140,10 @@ python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린
 ### 주간 에디션 자동 갱신
 
 - `lib/genrank.js`의 `checkAndSync()`가 `/runs?language=ko`로 새 `completed` 주를 확인하고, 새 주가 있으면 18개 카테고리의 rankings·questions를 다시 받아 `data/genrank-cache/{week}.json`을 씁니다.
+- **API 한도(분당 30건) 대응**: 요청 사이 2.5초 간격(분당 24건 이하)으로 호출하고, 429/503이면 `Retry-After` 또는 60초를 기다려 1회 재시도합니다. 카테고리 하나가 끝날 때마다 `{week}.partial.json`에 부분 저장하고, 38건이 끝나면 임시 파일에 쓴 뒤 `rename`으로 원자적 교체하며 기존 캐시는 그대로 둡니다. 중간에 끊기면 다음 실행에서 부분 저장부터 이어 받습니다.
 - 서버는 시작 직후 + 6시간마다 확인합니다(`server.startRefresh()`). 성공 시 메모리 모델을 다시 로드합니다.
 - **오류·빈 결과 UI**: API 오류·429·키 없음·캐시 없음 모두 기존 캐시를 유지한 채 화면 상단·푸터·`/status`에 상태를 표시합니다. 캐시 자체가 없으면 GenRank 블록은 "순위를 표시할 수 없습니다" 안내만 렌더링하고 숫자를 지어내지 않습니다.
-- 테스트: `tests/genrank.test.js`에서 가짜 API로 새 주 갱신·최신 주 스킵·503 stale 유지·키 미기록을 검증합니다.
+- 테스트: `tests/genrank.test.js`에서 가짜 API로 새 주 갱신·최신 주 스킵·503 stale 유지·키 미기록, 요청 간격 2.5초, 429 Retry-After 재시도, 부분 저장 후 이어 받기를 검증합니다.
 
 ### API 키 보안
 
@@ -195,13 +197,13 @@ python3 scripts/capture-screenshots.py  # 390/1280 실제 브라우저 스크린
 ## 7. 테스트 · 검증
 
 ```text
-node --test tests/  →  tests 38 · pass 38 · fail 0
+node --test  →  tests 53 · pass 53 · fail 0
 ```
 
-- `tests/data.test.js`: 품목 24·지자체 10·카테고리 18 매핑, 공식 수수료 표본 일치(천안·강남·마포·송파·수원·해운대·수성·연수·유성·서구), 커버리지 90% 이상, 평균 폴백, 격차 계산
-- `tests/receipt.test.js`: 1599-0903 규칙, 영수증 계산(냉장고 0원/8,000원 절약, 소파 4,000원, 청소기 조건부), 이사 세트 합산(22,000 / 14,000 / 8,000), 소형가전 5개 규칙
-- `tests/genrank.test.js`: 2026-12-20 캐시 로드, 가짜 API로 새 주(2026-12-27) 자동 갱신·최신 주 스킵·503 stale 유지·키 미기록 확인
-- `tests/ssr.test.js`: 16개 경로 SSR 상태·첫 HTML 콘텐츠·`title`/`description`/`canonical`/`og:*`/JSON-LD, 금지 표현(`AI 기반`, `한눈에`, `인사이트`, `스마트한`, `혁신적인`) 0건, partial 렌더, `POST /api/cart`, robots·sitemap·og PNG(1200×630), 404, 키 비노출
+- `tests/data.test.js`: 품목 24·지자체 10·카테고리 18 매핑, 공식 수수료 표본 일치(천안·강남·마포·송파·수원·해운대·수성·연수·유성·서구), 커버리지 90% 이상, 평균 폴백, 격차 계산, 청소기 범위 정렬, 질문 인덱스 129개
+- `tests/receipt.test.js`: 1599-0903 규칙, 영수증 계산(냉장고 0원/8,000원 절약, 소파 4,000원, 청소기 조건부), 이사 세트 합산(22,000 / 14,000 / 8,000), 소형가전 5개 규칙, 한국어 조사(받침) 판별
+- `tests/genrank.test.js`: 2026-12-20 캐시 로드, 가짜 API로 새 주(2026-12-27) 자동 갱신·최신 주 스킵·503 stale 유지·키 미기록 확인, 2.5초 간격·429 재시도·부분 저장 이어 받기
+- `tests/ssr.test.js`: 핵심 경로 SSR 상태·첫 HTML 콘텐츠·`title`/`description`/`canonical`/`og:*`/JSON-LD, 금지 표현(`AI 기반`, `한눈에`, `인사이트`, `스마트한`, `혁신적인`) 0건, partial 렌더, `POST /api/cart`, robots·sitemap(353 URL)·og PNG(1200×630), 404, 키 비노출, 질문 페이지·조사·확인일·0원 결제 안내·`/status` 경로 등
 
 ### 실제 브라우저 검증 (`scripts/capture-screenshots.py`)
 
@@ -233,6 +235,7 @@ projects/beorilttae/
 ├── package.json              # 의존성 없음. start/test/sync/verify/build:og 스크립트
 ├── .gitignore                # .env*, 키 파일, node_modules 등
 ├── .env.example
+├── LICENSE                   # MIT
 ├── render.yaml               # Render 배포용 예시 (선택)
 ├── Dockerfile                # Fly/Render 등 컨테이너 배포용 (선택)
 ├── lib/
@@ -260,7 +263,7 @@ projects/beorilttae/
 │   ├── verify-data.js        # 데이터 검증
 │   ├── build-og.py           # OG 이미지 생성
 │   └── capture-screenshots.py# 390/1280 스크린샷 + 상호작용 검증
-├── tests/                    # node:test 테스트 38개
+├── tests/                    # node:test 테스트 53개
 ├── docs/
 │   ├── DATA-SOURCES.md       # 출처·기준일·수거기준 상세
 │   └── screenshots/          # PNG 19장 + capture-report.json

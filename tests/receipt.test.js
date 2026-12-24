@@ -93,3 +93,22 @@ test('GenRank 공개 에디션 주차 표기: 2026-12-20 → 2026-52', () => {
   const r = data.receipt(model, { regionSlug: 'cheonan', itemSlug: 'refrigerator', variantKey: 'large' });
   assert.equal(r.genrank.editionUrl, 'https://www.genrank.com/ko-kr/w/2026-52/c/products-home-appliances-major');
 });
+
+test('한국어 조사: 받침 유무에 맞게 고른다', () => {
+  const { josa, hasBatchim } = require('../lib/util');
+  assert.equal(hasBatchim('한샘'), true);
+  assert.equal(hasBatchim('세탁기'), false);
+  assert.equal(josa('한샘', '이/가'), '이');
+  assert.equal(josa('세탁기', '은/는'), '는');
+  assert.equal(josa('냉장고', '을/를'), '를');
+  assert.equal(josa('매트리스', '은/는'), '는');
+  assert.equal(josa('침대 프레임', '은/는'), '은');
+  assert.equal(josa('일반(통돌이)', '은/는'), '는');
+  assert.equal(josa('3인용', '을/를'), '을');
+  assert.equal(josa('TV', '은/는'), '는');
+  assert.equal(josa('2', '이/가'), '가');
+  assert.equal(josa('3', '이/가'), '이');
+  assert.equal(josa('냉장고', '으로/로'), '로');
+  assert.equal(josa('한샘', '으로/로'), '으로');
+  assert.equal(josa('파이팅', '으로/로'), '으로');
+});

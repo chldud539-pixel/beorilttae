@@ -448,6 +448,19 @@ select {
   border: 1px solid var(--ink); background: var(--paper-light); padding: 18px 18px 16px;
 }
 .side-note p { font-size: 13.5px; margin: 8px 0 0; }
+.hero-scene {
+  margin: 14px 0 0; padding: 8px 0 8px 12px; border-left: 3px solid var(--rust);
+  font-size: 14.5px; line-height: 1.6; color: var(--ink-2); max-width: 62ch;
+}
+.hero-scene strong { color: var(--ink); font-weight: 800; }
+.revisit-line { margin: -6px 0 26px; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+.cart-section--top { margin-top: 4px; }
+.finding-cond { display: block; margin-top: 3px; font-size: 11.5px; color: var(--muted); }
+.h-cond { display: block; margin-top: 4px; font-size: 0.5em; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.question-page .question-items { margin-bottom: 50px; }
+.question-page .leader-score { font-family: var(--font-mono); font-size: 14px; color: var(--muted); font-weight: 500; }
+.question-page .question-items .section-head { margin-bottom: 10px; }
+.question-page .question-items .section-head p { font-size: 13px; color: var(--ink-2); max-width: 70ch; }
 
 /* ---------- Cart ---------- */
 .cart-section { margin: 0 0 56px; }
@@ -471,7 +484,7 @@ select {
 .preset span { font-weight: 400; font-size: 12px; color: var(--muted); }
 .preset:hover { background: var(--rust-soft); }
 
-.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; width: 100%; max-width: 100%; }
 .cart-table, .fee-table, .ledger-table, .rank-table {
   width: 100%; border-collapse: collapse; font-size: 13.5px;
 }
@@ -731,6 +744,26 @@ select {
   .hero-note { display: none; }
   .picker { margin: 18px 0 22px; padding-top: 14px; }
   .picker-head { margin-bottom: 10px; }
+
+  /* 모바일 장바구니: 표를 품목별 세로 배열로 바꿔 「낼 돈」이 바로 보이게 */
+  .cart-table { min-width: 0; }
+  .cart-table thead { display: none; }
+  .cart-table, .cart-table tbody, .cart-table tfoot, .cart-table tr, .cart-table td { display: block; width: 100%; }
+  .cart-table tr { border-bottom: 1px solid var(--ink); padding: 8px 0; }
+  .cart-table td {
+    border-bottom: 0; padding: 3px 0; display: flex; justify-content: space-between;
+    align-items: baseline; gap: 12px; text-align: right;
+  }
+  .cart-table td::before {
+    content: attr(data-label); flex: 0 0 auto; font-family: var(--font-mono); font-size: 11px;
+    color: var(--muted); text-align: left; white-space: nowrap;
+  }
+  .cart-table td[data-label=""]::before { display: none; }
+  .cart-table td.cart-item { display: block; text-align: left; min-width: 0; font-size: 15px; }
+  .cart-table td.cart-item::before { display: none; }
+  .cart-table td.num { text-align: right !important; }
+  .cart-table tfoot tr { border-bottom: 0; border-top: 2px solid var(--ink); padding-top: 10px; }
+  .cart-table tfoot td { font-weight: 700; padding: 3px 0; }
 }
 @media (max-width: 560px) {
   body { font-size: 15.5px; }

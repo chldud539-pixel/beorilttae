@@ -14,6 +14,20 @@
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
 
+  function josaWord(word, forms) {
+    var pair = forms.split('/');
+    var s = String(word || '').trim();
+    while (s.length && /[\)\]}"'”’」』]/.test(s[s.length - 1])) s = s.slice(0, -1).trim();
+    if (!s) return pair[1];
+    var ch = s[s.length - 1];
+    var code = ch.charCodeAt(0);
+    var batchim = false;
+    if (code >= 0xAC00 && code <= 0xD7A3) batchim = (code - 0xAC00) % 28 !== 0;
+    else if (ch >= '0' && ch <= '9') batchim = '013678'.indexOf(ch) >= 0;
+    else if (/[A-Za-z]/.test(ch)) batchim = /[lmnr]/i.test(ch);
+    return batchim ? pair[0] : pair[1];
+  }
+
   function readStore() {
     try {
       var raw = localStorage.getItem(STORAGE_KEY);
@@ -117,25 +131,35 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'fetch' },
       body: JSON.stringify({ region: state.region, entries: state.entries })
-    }).then(function (res) { return res.json(); }).then(function (data) {
+    }).then(function (res) {
+      if (!res.ok) throw new Error('cart api ' + res.status);
+      return res.json();
+    }).then(function (data) {
       if (data && data.html) {
         var slot = $('[data-cart-slot]');
         if (slot) slot.innerHTML = data.html;
       }
-      var hint = $('[data-cart-hint]');
       return data;
     });
+  }
+
+  function showCartError() {
+    var hint = $('[data-cart-hint]');
+    if (hint) hint.textContent = '장바구니를 다시 계산하지 못했습니다. 새로고침해 주세요.';
   }
 
   function refreshAfterCartChange(hintText) {
     var q = currentQuery();
     var bulk = bulkQty();
     var jobs = [];
+    var cartFailed = false;
     if (q) jobs.push(fetchReceipt(q, bulk).catch(function () {}));
-    if (cartSlot) jobs.push(renderCart().catch(function () {}));
+    if (cartSlot) {
+      jobs.push(renderCart().catch(function () { cartFailed = true; showCartError(); }));
+    }
     Promise.all(jobs).then(function () {
       var hint = $('[data-cart-hint]');
-      if (hint && hintText) hint.textContent = hintText;
+      if (hint && hintText && !cartFailed) hint.textContent = hintText;
     });
   }
 
@@ -207,7 +231,8 @@
       else state.entries.push({ item: item, variant: variant, qty: 1 });
       state.region = region;
       var count = state.entries.reduce(function (n, e) { return n + e.qty; }, 0);
-      refreshAfterCartChange(add.getAttribute('data-label') + '을(를) 장바구니에 담았습니다. 지금 ' + count + '개.');
+      var label = add.getAttribute('data-label') || '';
+      refreshAfterCartChange(label + josaWord(label, '을/를') + ' 장바구니에 담았습니다. 지금 ' + count + '개.');
       if (cartSlot) {
         var cartTop = cartSlot.getBoundingClientRect().top + window.pageYOffset - 20;
         if (window.innerWidth < 700) window.scrollTo({ top: cartTop, behavior: 'smooth' });
@@ -268,6 +293,6 @@
         var q = currentQuery();
         if (q) fetchReceipt(q, data.bulkQty).catch(function () {});
       }
-    }).catch(function () {});
+    }).catch(function () { showCartError(); });
   }
 })();
